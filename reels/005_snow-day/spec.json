@@ -1,0 +1,17 @@
+{
+  "id": "005",
+  "slug": "snow-day",
+  "title": "The Snow Day",
+  "source": "source_gemini.mp4",
+  "hook": [[["Why did she", 0]], [["finally stop?", 1]]],
+  "lesson_a": [
+    [["The whole town stops for a day,", 0]],
+    [["and somehow ", 0], ["nobody falls behind", 1], [".", 0]]
+  ],
+  "lesson_b": [
+    [["Rest isn't the enemy of progress;", 0]],
+    [["it's ", 0], ["part of it", 1], [".", 0]]
+  ],
+  "cover_time": 9.6,
+  "cover_x": 0.55
+}
