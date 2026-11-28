@@ -1,0 +1,27 @@
+# Lumerious reels — working rules for Claude
+
+Lumerious is a page that shares one life lesson per day as a short animated reel featuring the character Kaia.
+**Always follow `STYLE_GUIDE.md` exactly.** Consistency of video, text and thumbnail is the brand identity. Never change fonts, sizes, colours, positions, timing or grade per reel. Only the clip, hook, lesson lines and cover moment change.
+
+## Files
+- `lessons.xlsx`: the content plan (columns: Sr No, Life lesson, Description). Added by the owner.
+- `progress.json`: the last Sr No that has a prompt sent, and the status of each reel.
+- `prompts/gemini_prompt_template.md`: the locked Gemini prompt.
+- `tools/build_reel.py`: builds a reel from `reels/<NNN_slug>/spec.json` + the Gemini clip. Run it, never hand-edit a reel.
+- `brand/`: Kaia reference images and the Lora fonts.
+- `reels/NNN_slug/`: `source_gemini.mp4`, `spec.json`, the final `NNN_slug.mp4`, `cover.png`, `post.md`.
+
+## Daily workflow
+1. **Prompt (scheduled, 9:00 AM IST).** Read `progress.json` and `lessons.xlsx`. Take the next Sr No after `last_prompted`. Write the Gemini prompt from the template (fill the setting and the 4 beats from the Description). Send it to the owner with SendUserMessage, ready to copy, and remind them to attach `brand/character/kaia_reference_front.png`. Update `progress.json` (status `prompt_sent`), then commit and push.
+2. **Edit (when the owner uploads the Gemini clip).** Copy it to `reels/NNN_slug/source_gemini.mp4`. Write `spec.json`:
+   - hook: 3–6 word curiosity question, 2 lines, key scene word in amber;
+   - lesson_a: the first sentence of the lesson; lesson_b: the rest; line breaks at natural pauses, 22–30 characters;
+   - cover_time: the source-clip second with the clearest emotional face plus the key object.
+   Run `python3 tools/build_reel.py reels/NNN_slug/spec.json`. Check frames at 0.5 s, 4 s, 9 s, 14 s and the end: the text must not overlap her head and must be readable. Fix the spec if not. Send the video and `cover.png` to the owner for approval. Write `post.md` (YouTube title, Facebook caption).
+3. **Publish (only after the owner says "approved").** Commit the reel folder and push to `main`. Schedule with Buffer (organization "My organization", `6b08675e04b6403758bb1971`):
+   - Lumerious Facebook page `6b0a90de8541f09ecbd07008`: `metadata.facebook.type = reel`.
+   - Lumerious YouTube `6b0a91c58541f09ecbd07694`: `metadata.youtube` type `short`, title from `post.md`, categoryId `22`, isAiGenerated `true`.
+   - Video URL: `https://raw.githubusercontent.com/databitlocker-max/Lumerious-reels/main/reels/NNN_slug/NNN_slug.mp4`; `thumbnailOffset` = the value printed by the build script.
+   - Use the owner's posting time (see `progress.json` → `posting_time`); ask if it is empty.
+   Never publish without the owner's explicit approval of that day's reel. Do not post to the "Impacting You" page.
+   Mark the reel `scheduled` in `progress.json`, then commit and push.

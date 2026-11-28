@@ -1,0 +1,18 @@
+{
+  "id": "001",
+  "slug": "left-on-kitchen-light",
+  "title": "The Left-On Kitchen Light",
+  "source": "source_gemini.mp4",
+  "hook": [[["Who left this", 0]], [["light on?", 1]]],
+  "lesson_a": [
+    [["Sometimes someone leaves ", 0], ["a light on", 1]],
+    [["because they expect you to return.", 0]]
+  ],
+  "lesson_b": [
+    [["Hope doesn't always know", 0]],
+    [["what will happen;", 0]],
+    [["sometimes it simply makes", 0]],
+    [["the way back", 1], [" feel possible.", 0]]
+  ],
+  "cover_time": 7.8
+}
