@@ -4,6 +4,7 @@ Lumerious is a page that shares one life lesson per day as a short animated reel
 **Always follow `STYLE_GUIDE.md` exactly.** Consistency of video, text and thumbnail is the brand identity. Never change fonts, sizes, colours, positions, timing or grade per reel. Only the clip, hook, lesson lines and cover moment change.
 
 ## Files
+- `PROJECT_PLAYBOOK.md`: the full end-to-end logic, IDs, decisions and troubleshooting. Read it when anything is unclear.
 - `lessons.xlsx`: the content plan (columns: Sr No, Life lesson, Description). Added by the owner.
 - `progress.json`: the last Sr No that has a prompt sent, posting slots, channel ids, and the status of each reel.
 - `prompts/gemini_prompt_template.md`: the locked Gemini prompt.
