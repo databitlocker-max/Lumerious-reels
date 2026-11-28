@@ -49,6 +49,9 @@ reels/NNN_slug/               source_gemini.mp4, spec.json, NNN_slug.mp4, cover.
 `reels/000_left-on-kitchen-light` is the approved reference reel (test, not in the list). Lesson Sr No N → folder `NNN_slug` (for example `001_empty-place-setting`).
 
 ## 5. The daily cycle
+### 5.0 On-demand prompts ("next")
+Gemini generations are limited, so the owner can ask for prompts one at a time. "next" means: send the Gemini prompt for the next Sr No after `last_prompted`, update `progress.json`, commit, push. The resulting reel goes through edit → approval → publish exactly as below and takes the next free slot after the latest scheduled reel.
+
 ### 5.1 Prompts (automatic, 8:34 AM IST)
 1. The scheduled task clones the repo and reads `CLAUDE.md`, `STYLE_GUIDE.md`, `progress.json`, `lessons.xlsx`.
 2. It takes the **next two Sr Nos** after `last_prompted`.

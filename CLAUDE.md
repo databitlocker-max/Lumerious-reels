@@ -12,6 +12,9 @@ Lumerious is a page that shares one life lesson per day as a short animated reel
 - `brand/`: Kaia reference images and the Lora fonts.
 - `reels/NNN_slug/`: `source_gemini.mp4`, `spec.json`, the final `NNN_slug.mp4`, `cover.png`, `post.md`.
 
+## On-demand mode (owner's Gemini generations are limited)
+When the owner says **"next"** (or asks for the next prompt): take the next Sr No after `last_prompted`, send ONE Gemini prompt for it (step 1 format), set `last_prompted` to it, commit and push. When the clip arrives, do steps 2 and 3 as usual: build, send for approval, then save and schedule it into the next free posting slot (07:30 / 22:30 IST, in Sr No order, after the latest scheduled reel in `progress.json`). Never skip or repeat a lesson.
+
 ## Daily workflow
 1. **Prompts (scheduled, about 9:00 AM IST). Two reels per day.** Read `progress.json` and `lessons.xlsx`. Take the next TWO Sr Nos after `last_prompted` (reel folder id = Sr No as three digits, e.g. `001_empty-place-setting`). Write one Gemini prompt per lesson. Write the Gemini prompt from the template (fill the setting and the 4 beats from the Description). Send it to the owner with SendUserMessage, ready to copy, and remind them to attach `brand/character/kaia_reference_front.png`. Set `last_prompted` to the second Sr No, mark both `prompt_sent`, then commit and push. If the list is finished, tell the owner instead.
 2. **Edit (when the owner uploads the Gemini clip).** Copy it to `reels/NNN_slug/source_gemini.mp4`. Write `spec.json`:
