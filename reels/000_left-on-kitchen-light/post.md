@@ -2,12 +2,28 @@
 
 **Lesson:** Sometimes someone leaves a light on because they expect you to return. Hope doesn't always know what will happen; sometimes it simply makes the way back feel possible.
 
-## YouTube Shorts title
-Someone left the light on for you 💡 #shorts
+**Keywords:** primary *hope*; secondary *coming home*, *someone waiting for you*, *life lessons*
 
-## Facebook / Instagram caption
-Sometimes a light left on says more than any message ever could. 💡
-Who's the person who keeps a light on for you? Tag them. 🤍
+## YouTube Shorts title
+The Light Left On for You 💡 A Story of Hope #shorts
+
+## YouTube description
+A short animated story about hope, coming home and the people who wait for us. 💡
+
+Sometimes someone leaves a light on because they expect you to return. Hope doesn't always know what will happen; sometimes it simply makes the way back feel possible.
+
+Who keeps a light on for you?
+
+Lumerious: one animated life lesson every day. Subscribe for daily hope and comfort.
+
+#hope #lifelessons #cominghome #lumerious #shorts
+
+## Facebook caption
+A life lesson about hope and coming home: sometimes a light left on says more than any message. 💡
+
+Sometimes someone leaves a light on because they expect you to return. Hope doesn't always know what will happen; sometimes it simply makes the way back feel possible.
+
+Who keeps a light on for you? Tag them. 🤍
 
 #lifelessons #hope #cominghome #dailyreminder #lumerious
 

@@ -61,5 +61,30 @@ Lanczos upscale + light unsharp mask, contrast 1.04, saturation 1.06, gamma 0.98
 - Saved as `cover.png`; it is the last frame of the reel. Buffer thumbnail offset = (duration − 0.3 s) × 1000 ms.
 
 ## 9. Posting
-- Facebook: Reel. YouTube: Short, title = hook phrase or lesson line + 💡 + `#shorts`, category People & Blogs (22), AI-generated = true.
-- Caption: 1 reflective line + 1 engagement line (for example "Tag someone who…") + 3–5 hashtags, always including `#lumerious`.
+- Facebook: Reel. YouTube: Short, category People & Blogs (22), AI-generated = true, made for kids = false.
+- Every reel's copy is SEO-optimised and written to be found in YouTube and Facebook search (owner decision, 28 Nov 2026). Rules below.
+
+### 9.1 Keywords (first, before any copy)
+- Pick 1 **primary keyword phrase** and 2–3 **secondary keywords** from the lesson and Description: the words a US viewer would actually type (for example *missing a loved one at Christmas*, *holiday grief*, *hope*, *coming home*, *life lesson*, *self-worth*, *letting go*).
+- Prefer specific, emotional, real-life phrases over generic ones. Add the season or holiday (Thanksgiving, Christmas, New Year) when the lesson is about it. US spelling.
+- Use the keywords naturally; never stuff or repeat them unnaturally.
+
+### 9.2 YouTube Short title (58 characters or fewer, including `#shorts`)
+- Format: `<primary keyword phrase in Title Case> <emoji> <short descriptor> #shorts`. For example `The Light Left On for You 💡 A Story of Hope #shorts`.
+- The primary keyword comes first (the start of the title carries the most search weight). One emoji only.
+
+### 9.3 YouTube description (= the Buffer text for the YouTube post)
+1. Line 1 (shows in search results): one keyword-rich sentence, for example "A short animated story about hope, coming home and the people who wait for us." + emoji.
+2. The lesson, word for word.
+3. One engagement question.
+4. Channel line: "Lumerious: one animated life lesson every day. Subscribe for daily <theme>."
+5. 4–6 hashtags: the first three are the most searchable topic tags (YouTube shows them above the title), then `#lumerious`, and `#shorts` last.
+
+### 9.4 Facebook caption
+1. Line 1 (the first ~125 characters show before "See more"): a reflective line that contains the primary keyword, for example "A life lesson about hope and coming home: …".
+2. The lesson, word for word.
+3. One engagement line (a question, or "Tag someone who…").
+4. 3–5 hashtags: one broad (`#lifelessons`), 2–3 specific topic tags, and always `#lumerious`. Avoid only-crowded tags like `#family` or `#love` on their own.
+
+### 9.5 post.md layout
+`# NNN — Title`, then **Lesson**, **Keywords** (primary + secondary), **YouTube Shorts title**, **YouTube description**, **Facebook caption**, **Publishing** (thumbnail offset, AI-generated).

@@ -83,14 +83,14 @@ Gemini generations are limited, so the owner can ask for prompts one at a time. 
    - `shift` (optional, 440–520, default 440): lower the picture if her head rises into the text or signature. This is the **only** per-reel layout adjustment allowed (owner-approved 28 Nov 2026).
 3. Run `python3 tools/build_reel.py reels/NNN_slug/spec.json`. It prints the video path, duration and `thumbnail_offset_ms`.
 4. Check frames at about 0.5 s, 4 s, 9 s, 12–14 s and the end: text readable, never over her head or hair, signature clear, cover clean. If anything touches, raise `shift` or adjust the line breaks or cover, then rebuild.
-5. Write `post.md`: YouTube Short title (58 characters or fewer, ends with `#shorts`), Facebook caption (1 reflective line + 1 engagement line + 3–5 hashtags including `#lumerious`), thumbnail offset, AI-generated = yes.
+5. Write `post.md`, SEO-optimised, following STYLE_GUIDE.md §9 exactly: keywords (1 primary + 2–3 secondary, what US viewers search), YouTube Short title (58 characters or fewer, primary keyword first, ends with `#shorts`), YouTube description (keyword line, lesson, question, channel line, 4–6 hashtags), Facebook caption (keyword-rich first line, lesson, engagement line, 3–5 hashtags including `#lumerious`), thumbnail offset, AI-generated = yes.
 6. Send the reel, `cover.png` and the post copy to the owner for approval.
 
 ### 5.4 Publish (Claude, only after "approved")
 1. Commit and push the reel folder (Buffer needs the public raw GitHub URL).
 2. Buffer `create_post` twice, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = next free slot:
-   - Facebook: `metadata.facebook.type = "reel"`, caption from `post.md`.
-   - YouTube: `metadata.youtube = {type: "short", title, categoryId: "22", isAiGenerated: true, madeForKids: false, privacy: "public"}`.
+   - Facebook: `metadata.facebook.type = "reel"`, text = the Facebook caption from `post.md`.
+   - YouTube: text = the YouTube description from `post.md`; `metadata.youtube = {type: "short", title, categoryId: "22", isAiGenerated: true, madeForKids: false, privacy: "public"}`.
    - Video asset: raw GitHub URL, `thumbnailOffset` from the build (15200 ms for a 15.5 s reel).
 3. Posting slots (IST): **07:30** (= 9:00 PM US Eastern, previous evening) and **22:30** (= 12:00 PM US Eastern). Fill in Sr No order. Keep Buffer under 10 scheduled posts.
 4. Update `progress.json` (status `scheduled`, time, Buffer post ids), then commit, push, and confirm with a table (IST and US Eastern).
