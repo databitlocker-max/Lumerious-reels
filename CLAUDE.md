@@ -5,14 +5,14 @@ Lumerious is a page that shares one life lesson per day as a short animated reel
 
 ## Files
 - `lessons.xlsx`: the content plan (columns: Sr No, Life lesson, Description). Added by the owner.
-- `progress.json`: the last Sr No that has a prompt sent, and the status of each reel.
+- `progress.json`: the last Sr No that has a prompt sent, posting slots, channel ids, and the status of each reel.
 - `prompts/gemini_prompt_template.md`: the locked Gemini prompt.
 - `tools/build_reel.py`: builds a reel from `reels/<NNN_slug>/spec.json` + the Gemini clip. Run it, never hand-edit a reel.
 - `brand/`: Kaia reference images and the Lora fonts.
 - `reels/NNN_slug/`: `source_gemini.mp4`, `spec.json`, the final `NNN_slug.mp4`, `cover.png`, `post.md`.
 
 ## Daily workflow
-1. **Prompt (scheduled, 9:00 AM IST).** Read `progress.json` and `lessons.xlsx`. Take the next Sr No after `last_prompted`. Write the Gemini prompt from the template (fill the setting and the 4 beats from the Description). Send it to the owner with SendUserMessage, ready to copy, and remind them to attach `brand/character/kaia_reference_front.png`. Update `progress.json` (status `prompt_sent`), then commit and push.
+1. **Prompts (scheduled, about 9:00 AM IST). Two reels per day.** Read `progress.json` and `lessons.xlsx`. Take the next TWO Sr Nos after `last_prompted` (reel folder id = Sr No as three digits, e.g. `001_empty-place-setting`). Write one Gemini prompt per lesson. Write the Gemini prompt from the template (fill the setting and the 4 beats from the Description). Send it to the owner with SendUserMessage, ready to copy, and remind them to attach `brand/character/kaia_reference_front.png`. Set `last_prompted` to the second Sr No, mark both `prompt_sent`, then commit and push. If the list is finished, tell the owner instead.
 2. **Edit (when the owner uploads the Gemini clip).** Copy it to `reels/NNN_slug/source_gemini.mp4`. Write `spec.json`:
    - hook: 3–6 word curiosity question, 2 lines, key scene word in amber;
    - lesson_a: the first sentence of the lesson; lesson_b: the rest; line breaks at natural pauses, 22–30 characters;
@@ -22,6 +22,7 @@ Lumerious is a page that shares one life lesson per day as a short animated reel
    - Lumerious Facebook page `6b0a90de8541f09ecbd07008`: `metadata.facebook.type = reel`.
    - Lumerious YouTube `6b0a91c58541f09ecbd07694`: `metadata.youtube` type `short`, title from `post.md`, categoryId `22`, isAiGenerated `true`.
    - Video URL: `https://raw.githubusercontent.com/databitlocker-max/Lumerious-reels/main/reels/NNN_slug/NNN_slug.mp4`; `thumbnailOffset` = the value printed by the build script.
-   - Use the owner's posting time (see `progress.json` → `posting_time`); ask if it is empty.
+   - Posting slots: `progress.json` → `posting_times_ist` (07:30 and 22:30 IST). Give each approved reel the next free slot, in Sr No order. Buffer's free plan holds at most 10 scheduled posts.
+   - Caption text = the Facebook caption in `post.md`; the YouTube title is a Short title of 58 characters or fewer ending in `#shorts`.
    Never publish without the owner's explicit approval of that day's reel. Do not post to the "Impacting You" page.
    Mark the reel `scheduled` in `progress.json`, then commit and push.

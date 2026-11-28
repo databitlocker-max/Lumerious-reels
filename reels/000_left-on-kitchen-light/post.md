@@ -1,4 +1,4 @@
-# 001 — The Left-On Kitchen Light
+# 000 — The Left-On Kitchen Light
 
 **Lesson:** Sometimes someone leaves a light on because they expect you to return. Hope doesn't always know what will happen; sometimes it simply makes the way back feel possible.
 
