@@ -1,5 +1,5 @@
 {
-  "last_prompted": 2,
+  "last_prompted": 3,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -45,6 +45,11 @@
         "facebook": "6b0af4c779d323bf6490bb9b",
         "youtube": "6b0af4c779d323bf6490bc06"
       }
+    },
+    "003": {
+      "title": "The Lunchbox Note",
+      "status": "prompt_sent",
+      "prompted": "2026-11-28"
     }
   }
 }
