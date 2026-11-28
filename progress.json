@@ -1,10 +1,25 @@
 {
   "last_prompted": 0,
   "reels_per_day": 2,
-  "posting_times_ist": ["07:30", "22:30"],
+  "posting_times_ist": [
+    "07:30",
+    "22:30"
+  ],
   "posting_note": "07:30 IST = 9:00 PM US Eastern (previous evening); 22:30 IST = 12:00 PM US Eastern. Taken from the owner's posting-time sheet.",
-  "channels": {"facebook": "6b0a90de8541f09ecbd07008", "youtube": "6b0a91c58541f09ecbd07694"},
+  "channels": {
+    "facebook": "6b0a90de8541f09ecbd07008",
+    "youtube": "6b0a91c58541f09ecbd07694"
+  },
   "reels": {
-    "000": {"title": "The Left-On Kitchen Light", "status": "approved", "note": "test reel, not in lessons.xlsx"}
+    "000": {
+      "title": "The Left-On Kitchen Light",
+      "status": "scheduled",
+      "note": "test reel, not in lessons.xlsx",
+      "scheduled_ist": "2026-11-28 22:30",
+      "buffer_posts": {
+        "facebook": "6b0a99ae42da3f93b800cf2a",
+        "youtube": "6b0a99afeb08204b2e9b4f1e"
+      }
+    }
   }
 }
