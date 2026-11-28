@@ -1,0 +1,67 @@
+{
+  "id": "004",
+  "slug": "jack-o-lantern",
+  "title": "The Jack-o'-Lantern",
+  "source": "source_gemini.mp4",
+  "hook": [
+    [
+      [
+        "What fills an",
+        0
+      ]
+    ],
+    [
+      [
+        "empty pumpkin?",
+        1
+      ]
+    ]
+  ],
+  "lesson_a": [
+    [
+      [
+        "A pumpkin has to be hollowed out",
+        0
+      ]
+    ],
+    [
+      [
+        "before it can ",
+        0
+      ],
+      [
+        "hold a light",
+        1
+      ],
+      [
+        ".",
+        0
+      ]
+    ]
+  ],
+  "lesson_b": [
+    [
+      [
+        "Sometimes the empty seasons are",
+        0
+      ]
+    ],
+    [
+      [
+        "what make room for ",
+        0
+      ],
+      [
+        "your glow",
+        1
+      ],
+      [
+        ".",
+        0
+      ]
+    ]
+  ],
+  "cover_time": 8.0,
+  "shift": 520,
+  "cover_zoom": 1.0
+}
