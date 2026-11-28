@@ -13,12 +13,17 @@
   "reels": {
     "000": {
       "title": "The Left-On Kitchen Light",
-      "status": "scheduled",
+      "status": "posted",
       "note": "test reel, not in lessons.xlsx",
       "scheduled_ist": "2026-11-28 22:30",
       "buffer_posts": {
         "facebook": "6b0a99ae42da3f93b800cf2a",
         "youtube": "6b0a99afeb08204b2e9b4f1e"
+      },
+      "posted_ist": "2026-11-28 22:32",
+      "live_urls": {
+        "facebook": "https://www.facebook.com/reel/28945824511762054/",
+        "youtube": "https://www.youtube.com/shorts/g3D9uVFlqOQ"
       }
     },
     "001": {
@@ -68,8 +73,13 @@
     },
     "005": {
       "title": "The Snow Day",
-      "status": "prompt_sent",
-      "prompted": "2026-11-28"
+      "status": "scheduled",
+      "prompted": "2026-11-28",
+      "scheduled_ist": "2026-11-30 22:30",
+      "buffer_posts": {
+        "facebook": "6b0b147a5e276ead9fc013f1",
+        "youtube": "6b0b147b64285fb33724d79d"
+      }
     }
   }
 }
