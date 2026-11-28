@@ -23,12 +23,17 @@
     },
     "001": {
       "title": "The Empty Place Setting",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-11-28",
-      "scheduled_ist": "2026-11-29 07:30",
       "buffer_posts": {
         "facebook": "6b0aa8502d54762da5a8b796",
         "youtube": "6b0aa8512d54762da5a8b7c7"
+      },
+      "posted_ist": "2026-11-28 16:44",
+      "note": "published early on owner request (test of Facebook + YouTube)",
+      "live_urls": {
+        "facebook": "https://facebook.com/1089223264265975_122136967526985272",
+        "youtube": "https://www.youtube.com/watch?v=uDT_qq6KoEk"
       }
     }
   }
