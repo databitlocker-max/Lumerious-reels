@@ -1,5 +1,5 @@
 {
-  "last_prompted": 1,
+  "last_prompted": 2,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -35,6 +35,11 @@
         "facebook": "https://facebook.com/1089223264265975_122136967526985272",
         "youtube": "https://www.youtube.com/watch?v=uDT_qq6KoEk"
       }
+    },
+    "002": {
+      "title": "The Tangled Christmas Lights",
+      "status": "prompt_sent",
+      "prompted": "2026-11-28"
     }
   }
 }
