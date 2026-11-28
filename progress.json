@@ -38,8 +38,13 @@
     },
     "002": {
       "title": "The Tangled Christmas Lights",
-      "status": "prompt_sent",
-      "prompted": "2026-11-28"
+      "status": "scheduled",
+      "prompted": "2026-11-28",
+      "scheduled_ist": "2026-11-29 07:30",
+      "buffer_posts": {
+        "facebook": "6b0af4c779d323bf6490bb9b",
+        "youtube": "6b0af4c779d323bf6490bc06"
+      }
     }
   }
 }
