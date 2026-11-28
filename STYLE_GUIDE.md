@@ -19,6 +19,7 @@ All values below are hard-coded in `tools/build_reel.py`. Do not change them per
 - Kaia's face sits in the centre band, about y = 350–1200 px.
 - Bottom 400 px and right 120 px: nothing important (caption, buttons, profile).
 - The picture is shifted down by 440 px and the top is filled with a soft stretch of the ceiling. This frees the top for text and frames out the Gemini mark.
+- Only allowed per-reel adjustment (approved by the owner 28 Nov 2026): if her head rises into the text or signature at any moment, set `"shift"` in spec.json up to 520 px. Nothing else about the layout changes.
 
 ## 3. Character: Kaia (must match `brand/character/`)
 Early twenties; big warm brown eyes with long lashes; rosy cheeks with light freckles; gentle small smile; dark brown hair in a messy high bun with loose wispy strands; oversized cream chunky-knit sweater; light-blue high-waisted mom jeans with rolled cuffs; white sneakers; brown leather backpack. 3D animated feature-film style, warm cinematic light. Slow, natural human pace.

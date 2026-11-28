@@ -75,6 +75,9 @@ def gradient():
 
 def build(spec_path):
     spec = json.load(open(spec_path))
+    global SHIFT
+    SHIFT = int(spec.get("shift", 440))  # allowed 440-520: lower the picture if her head rises into the text
+    assert 440 <= SHIFT <= 520, "shift must stay between 440 and 520"
     outdir = os.path.dirname(os.path.abspath(spec_path))
     src = spec["source"] if os.path.isabs(spec["source"]) else os.path.join(outdir, spec["source"])
     tmp = tempfile.mkdtemp(prefix="reel_")

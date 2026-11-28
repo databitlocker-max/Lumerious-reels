@@ -1,0 +1,73 @@
+{
+  "id": "001",
+  "slug": "empty-place-setting",
+  "title": "The Empty Place Setting",
+  "source": "source_gemini.mp4",
+  "hook": [
+    [
+      [
+        "Who is this",
+        0
+      ]
+    ],
+    [
+      [
+        "plate for?",
+        1
+      ]
+    ]
+  ],
+  "lesson_a": [
+    [
+      [
+        "At the holiday table, some families",
+        0
+      ]
+    ],
+    [
+      [
+        "still set ",
+        0
+      ],
+      [
+        "a plate",
+        1
+      ],
+      [
+        " for the one",
+        0
+      ]
+    ],
+    [
+      [
+        "who's far away.",
+        0
+      ]
+    ]
+  ],
+  "lesson_b": [
+    [
+      [
+        "Missing someone is just love",
+        0
+      ]
+    ],
+    [
+      [
+        "that hasn't found ",
+        0
+      ],
+      [
+        "its way home",
+        1
+      ],
+      [
+        " yet.",
+        0
+      ]
+    ]
+  ],
+  "cover_time": 4.2,
+  "cover_x": 0.75,
+  "shift": 510
+}
