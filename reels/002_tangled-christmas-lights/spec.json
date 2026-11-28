@@ -1,0 +1,17 @@
+{
+  "id": "002",
+  "slug": "tangled-christmas-lights",
+  "title": "The Tangled Christmas Lights",
+  "source": "source_gemini.mp4",
+  "hook": [[["Too tangled", 0]], [["to shine?", 1]]],
+  "lesson_a": [
+    [["Every December the lights come", 0]],
+    [["out of the box ", 0], ["in knots", 1], [", and", 0]],
+    [["every year they still shine.", 0]]
+  ],
+  "lesson_b": [
+    [["Being a little tangled", 0]],
+    [["doesn't mean you've lost ", 0], ["your glow", 1], [".", 0]]
+  ],
+  "cover_time": 9.4
+}
