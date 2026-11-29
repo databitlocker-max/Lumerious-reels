@@ -43,7 +43,7 @@
     },
     "002": {
       "title": "The Tangled Christmas Lights",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-11-28",
       "scheduled_ist": "2026-11-29 07:30",
       "buffer_posts": {
@@ -53,7 +53,7 @@
     },
     "003": {
       "title": "The Lunchbox Note",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-11-28",
       "scheduled_ist": "2026-11-29 22:30",
       "buffer_posts": {
@@ -93,10 +93,13 @@
     },
     "007": {
       "title": "The Ice Cream Truck",
-      "status": "approved",
+      "status": "scheduled",
       "prompted": "2026-11-29",
-      "planned_slot_ist": "2026-12-01 22:30",
-      "note": "approved 2026-11-29; Buffer free plan full (10/10), schedule after the 2026-11-29 22:30 IST posts publish"
+      "scheduled_ist": "2026-12-01 22:30",
+      "buffer_posts": {
+        "facebook": "6b0c5ddf3e3c740122ce5e24",
+        "youtube": "6b0c5de529c771e720c057d6"
+      }
     }
   }
 }
