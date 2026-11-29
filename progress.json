@@ -1,5 +1,5 @@
 {
-  "last_prompted": 5,
+  "last_prompted": 7,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -80,6 +80,16 @@
         "facebook": "6b0b147a5e276ead9fc013f1",
         "youtube": "6b0b147b64285fb33724d79d"
       }
+    },
+    "006": {
+      "title": "The Lemonade Stand",
+      "status": "prompt_sent",
+      "prompted": "2026-11-29"
+    },
+    "007": {
+      "title": "The Ice Cream Truck",
+      "status": "prompt_sent",
+      "prompted": "2026-11-29"
     }
   }
 }
