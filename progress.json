@@ -83,13 +83,20 @@
     },
     "006": {
       "title": "The Lemonade Stand",
-      "status": "prompt_sent",
-      "prompted": "2026-11-29"
+      "status": "scheduled",
+      "prompted": "2026-11-29",
+      "scheduled_ist": "2026-12-01 07:30",
+      "buffer_posts": {
+        "facebook": "6b0b9f16c2c05b6cf4c546a8",
+        "youtube": "6b0b9f175d4376bde3ff2cd7"
+      }
     },
     "007": {
       "title": "The Ice Cream Truck",
-      "status": "prompt_sent",
-      "prompted": "2026-11-29"
+      "status": "approved",
+      "prompted": "2026-11-29",
+      "planned_slot_ist": "2026-12-01 22:30",
+      "note": "approved 2026-11-29; Buffer free plan full (10/10), schedule after the 2026-11-29 22:30 IST posts publish"
     }
   }
 }
