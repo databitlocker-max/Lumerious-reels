@@ -1,0 +1,18 @@
+{
+  "id": "006",
+  "slug": "lemonade-stand",
+  "title": "The Lemonade Stand",
+  "source": "source_gemini.mp4",
+  "hook": [[["Is a cardboard", 0]], [["sign", 1], [" enough?", 0]]],
+  "lesson_a": [
+    [["A kid with a ", 0], ["cardboard sign", 1]],
+    [["doesn't wait for", 0]],
+    [["a perfect business plan.", 0]]
+  ],
+  "lesson_b": [
+    [["Start small, start messy,", 0]],
+    [["just start", 1], [".", 0]]
+  ],
+  "cover_time": 9.4,
+  "shift": 440
+}
