@@ -63,12 +63,17 @@
     },
     "004": {
       "title": "The Jack-o'-Lantern",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-11-28",
       "scheduled_ist": "2026-11-30 07:30",
       "buffer_posts": {
         "facebook": "6b0b0d2e1a50ad405051cb6c",
         "youtube": "6b0b0d2f276608a6bbbe4d1c"
+      },
+      "posted_ist": "2026-11-30 07:31",
+      "live_urls": {
+        "facebook": "https://www.facebook.com/reel/975510658741050/",
+        "youtube": "https://www.youtube.com/shorts/0blCgDoSzuE"
       }
     },
     "005": {
@@ -103,13 +108,23 @@
     },
     "008": {
       "title": "The High School Bleachers",
-      "status": "prompt_sent",
-      "prompted": "2026-11-30"
+      "status": "scheduled",
+      "prompted": "2026-11-30",
+      "scheduled_ist": "2026-12-02 07:30",
+      "buffer_posts": {
+        "facebook": "6b0cf7d4f3fb6202569797ce",
+        "youtube": "6b0cf7d4f861a56d8755bb4e"
+      }
     },
     "009": {
       "title": "The Piggy Bank",
-      "status": "prompt_sent",
-      "prompted": "2026-11-30"
+      "status": "scheduled",
+      "prompted": "2026-11-30",
+      "scheduled_ist": "2026-12-02 22:30",
+      "buffer_posts": {
+        "facebook": "6b0cf7d53e3c740122158e64",
+        "youtube": "6b0cf7d6fdca5b489430c4e7"
+      }
     }
   }
 }
