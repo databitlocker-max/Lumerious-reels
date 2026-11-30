@@ -1,5 +1,5 @@
 {
-  "last_prompted": 7,
+  "last_prompted": 9,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -100,6 +100,16 @@
         "facebook": "6b0c5ddf3e3c740122ce5e24",
         "youtube": "6b0c5de529c771e720c057d6"
       }
+    },
+    "008": {
+      "title": "The High School Bleachers",
+      "status": "prompt_sent",
+      "prompted": "2026-11-30"
+    },
+    "009": {
+      "title": "The Piggy Bank",
+      "status": "prompt_sent",
+      "prompted": "2026-11-30"
     }
   }
 }
