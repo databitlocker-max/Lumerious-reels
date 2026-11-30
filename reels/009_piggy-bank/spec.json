@@ -1,0 +1,18 @@
+{
+  "id": "009",
+  "slug": "piggy-bank",
+  "title": "The Piggy Bank",
+  "source": "source_gemini.mp4",
+  "hook": [[["What makes a", 0]], [["piggy bank", 1], [" heavy?", 0]]],
+  "lesson_a": [
+    [["It fills ", 0], ["one coin at a time", 1], [",", 0]],
+    [["and nobody notices", 0]],
+    [["until it's heavy.", 0]]
+  ],
+  "lesson_b": [
+    [["Quiet consistency", 1], [" becomes", 0]],
+    [["something no one can ignore.", 0]]
+  ],
+  "cover_time": 7.6,
+  "shift": 520
+}
