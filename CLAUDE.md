@@ -23,7 +23,7 @@ When the owner says **"next"** (or asks for the next prompt): take the next Sr N
    - cover_time: the source-clip second with the clearest emotional face plus the key object.
    Run `python3 tools/build_reel.py reels/NNN_slug/spec.json`. Check frames at 0.5 s, 4 s, 9 s, 14 s and the end: the text must not overlap her head and must be readable. Fix the spec if not. Send the video and `cover.png` to the owner for approval. Write `post.md`, SEO-optimised per `STYLE_GUIDE.md` §9 (keywords, YouTube title, YouTube description, Facebook caption).
 3. **Publish (only after the owner says "approved").** Commit the reel folder and push to `main`. Schedule with Buffer (organization "My organization", `6b08675e04b6403758bb1971`):
-   - Lumerious Facebook page `6b0a90de8541f09ecbd07008`: `metadata.facebook.type = reel`.
+   - Lumerious Facebook page `6b0a90de8541f09ecbd07008`: `metadata.facebook.type = reel`. **Always add the thumbnail on Facebook:** video asset `thumbnailOffset` (cover frame) + `title`, then `get_post` to verify the thumbnail is set before confirming (see PROJECT_PLAYBOOK §5.4).
    - Lumerious YouTube `6b0a91c58541f09ecbd07694`: `metadata.youtube` type `short`, title from `post.md`, categoryId `22`, isAiGenerated `true`.
    - Video URL: `https://raw.githubusercontent.com/databitlocker-max/Lumerious-reels/main/reels/NNN_slug/NNN_slug.mp4`; `thumbnailOffset` = the value printed by the build script.
    - Posting slots: `progress.json` → `posting_times_ist` (07:30 and 22:30 IST). Give each approved reel the next free slot, in Sr No order. Buffer's free plan holds at most 10 scheduled posts.

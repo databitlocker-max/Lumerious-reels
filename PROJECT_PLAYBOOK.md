@@ -90,6 +90,7 @@ Gemini generations are limited, so the owner can ask for prompts one at a time. 
 1. Commit and push the reel folder (Buffer needs the public raw GitHub URL).
 2. Buffer `create_post` twice, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = next free slot:
    - Facebook: `metadata.facebook.type = "reel"`, text = the Facebook caption from `post.md`.
+   - **Facebook thumbnail (always, owner rule 1 Dec 2026):** the Facebook post must carry the cover as its thumbnail: video asset `metadata.thumbnailOffset` = the build's value (cover frame) and `metadata.title` = the reel title. After `create_post`, `get_post` the Facebook post and confirm `assets[0].video.thumbnailOffset` is set and the `thumbnail` URL shows the cover; if not, `edit_post` to fix it before confirming. Also send `cover.png` with the confirmation so the owner can set it as the Reel cover in Meta Business Suite if Facebook ignores the offset.
    - YouTube: text = the YouTube description from `post.md`; `metadata.youtube = {type: "short", title, categoryId: "22", isAiGenerated: true, madeForKids: false, privacy: "public"}`.
    - Video asset: raw GitHub URL, `thumbnailOffset` from the build (15200 ms for a 15.5 s reel).
 3. Posting slots (IST): **07:30** (= 9:00 PM US Eastern, previous evening) and **22:30** (= 12:00 PM US Eastern). Fill in Sr No order. Keep Buffer under 10 scheduled posts.
