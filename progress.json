@@ -1,5 +1,5 @@
 {
-  "last_prompted": 11,
+  "last_prompted": 13,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -135,6 +135,16 @@
       "title": "The Gas Station Coffee",
       "status": "prompt_sent",
       "prompted": "2026-12-01"
+    },
+    "012": {
+      "title": "The Phone Cord",
+      "status": "prompt_sent",
+      "prompted": "2026-12-02"
+    },
+    "013": {
+      "title": "The Polaroid",
+      "status": "prompt_sent",
+      "prompted": "2026-12-02"
     }
   }
 }
