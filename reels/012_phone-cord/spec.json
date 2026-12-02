@@ -1,0 +1,20 @@
+{
+  "id": "012",
+  "slug": "phone-cord",
+  "title": "The Phone Cord",
+  "source": "source_gemini.mp4",
+  "hook": [[["How far will", 0]], [["this ", 0], ["cord", 1], [" stretch?", 0]]],
+  "lesson_a": [
+    [["You used to stretch", 0]],
+    [["the ", 0], ["phone cord", 1], [" as far", 0]],
+    [["as it would go just", 0]],
+    [["to talk in private.", 0]]
+  ],
+  "lesson_b": [
+    [["People always find a way", 0]],
+    [["to ", 0], ["stay close", 1], [" to who matters.", 0]]
+  ],
+  "cover_time": 9.0,
+  "cover_x": 0.6,
+  "shift": 520
+}

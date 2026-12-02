@@ -1,0 +1,19 @@
+{
+  "id": "013",
+  "slug": "polaroid",
+  "title": "The Polaroid",
+  "source": "source_gemini.mp4",
+  "hook": [[["Why is this", 0]], [["photo", 1], [" still blank?", 0]]],
+  "lesson_a": [
+    [["It comes out ", 0], ["blank", 1], [",", 0]],
+    [["and you have to wait", 0]],
+    [["for the picture to appear.", 0]]
+  ],
+  "lesson_b": [
+    [["Some memories ", 0], ["need time", 1]],
+    [["before you see what they were.", 0]]
+  ],
+  "cover_time": 9.2,
+  "cover_x": 0.55,
+  "shift": 520
+}
