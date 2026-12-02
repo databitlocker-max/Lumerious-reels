@@ -138,13 +138,19 @@
     },
     "012": {
       "title": "The Phone Cord",
-      "status": "prompt_sent",
-      "prompted": "2026-12-02"
+      "status": "scheduled",
+      "prompted": "2026-12-02",
+      "scheduled_ist": "2026-12-03 07:30",
+      "buffer_posts": {
+        "facebook": "6b0f9a845cc14d2c86c3c4c4",
+        "youtube": "6b0f9a84667b9591ec0bc12f"
+      }
     },
     "013": {
       "title": "The Polaroid",
-      "status": "prompt_sent",
-      "prompted": "2026-12-02"
+      "status": "approved",
+      "prompted": "2026-12-02",
+      "note": "approved 2026-12-02; schedule for 2026-12-03 22:30 IST once 009 posts (Buffer 10-post limit)"
     }
   }
 }
