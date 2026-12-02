@@ -148,9 +148,13 @@
     },
     "013": {
       "title": "The Polaroid",
-      "status": "approved",
+      "status": "scheduled",
       "prompted": "2026-12-02",
-      "note": "approved 2026-12-02; schedule for 2026-12-03 22:30 IST once 009 posts (Buffer 10-post limit)"
+      "scheduled_ist": "2026-12-03 22:30",
+      "buffer_posts": {
+        "facebook": "6b105128f3809474299ebd00",
+        "youtube": "6b105129a54634fe07e4aa5f"
+      }
     }
   }
 }
