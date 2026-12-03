@@ -1,0 +1,20 @@
+{
+  "id": "015",
+  "slug": "moving-box",
+  "title": "The Moving Box",
+  "source": "source_gemini.mp4",
+  "hook": [[["What's really", 0]], [["in this ", 0], ["box", 1], ["?", 0]]],
+  "lesson_a": [
+    [["You label it ", 0], ["kitchen", 1], [",", 0]],
+    [["but you're really packing", 0]],
+    [["a whole chapter.", 0]]
+  ],
+  "lesson_b": [
+    [["It's okay to ", 0], ["feel heavy", 1]],
+    [["while carrying your life", 0]],
+    [["somewhere new.", 0]]
+  ],
+  "cover_time": 8.5,
+  "cover_x": 0.5,
+  "shift": 520
+}

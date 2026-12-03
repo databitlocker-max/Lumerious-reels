@@ -1,0 +1,19 @@
+{
+  "id": "014",
+  "slug": "little-league-scoreboard",
+  "title": "The Little League Scoreboard",
+  "source": "source_gemini.mp4",
+  "hook": [[["Who remembers", 0]], [["the ", 0], ["score", 1], ["?", 0]]],
+  "lesson_a": [
+    [["Kids forget the score", 0]],
+    [["by dinner, but they", 0]],
+    [["remember ", 0], ["who cheered", 1], [".", 0]]
+  ],
+  "lesson_b": [
+    [["In the end, ", 0], ["presence", 1]],
+    [["outlasts the result.", 0]]
+  ],
+  "cover_time": 8.0,
+  "cover_x": 0.5,
+  "shift": 520
+}
