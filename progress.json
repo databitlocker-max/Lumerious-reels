@@ -1,5 +1,5 @@
 {
-  "last_prompted": 13,
+  "last_prompted": 15,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -155,6 +155,16 @@
         "facebook": "6b105128f3809474299ebd00",
         "youtube": "6b105129a54634fe07e4aa5f"
       }
+    },
+    "014": {
+      "title": "The Little League Scoreboard",
+      "status": "prompt_sent",
+      "prompted": "2026-12-03"
+    },
+    "015": {
+      "title": "The Moving Box",
+      "status": "prompt_sent",
+      "prompted": "2026-12-03"
     }
   }
 }
