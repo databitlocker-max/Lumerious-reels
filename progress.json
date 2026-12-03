@@ -158,13 +158,20 @@
     },
     "014": {
       "title": "The Little League Scoreboard",
-      "status": "prompt_sent",
-      "prompted": "2026-12-03"
+      "status": "scheduled",
+      "prompted": "2026-12-03",
+      "scheduled_ist": "2026-12-04 07:30",
+      "buffer_posts": {
+        "facebook": "6b10fad029c7a3183cd09443",
+        "youtube": "6b10fad16393f7b525e0cd90"
+      }
     },
     "015": {
       "title": "The Moving Box",
-      "status": "prompt_sent",
-      "prompted": "2026-12-03"
+      "status": "approved",
+      "prompted": "2026-12-03",
+      "planned_ist": "2026-12-04 22:30",
+      "note": "approved 2026-12-03; waiting for a Buffer slot (10-post limit) until 013 posts"
     }
   }
 }
