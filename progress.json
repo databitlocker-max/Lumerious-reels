@@ -138,7 +138,7 @@
     },
     "012": {
       "title": "The Phone Cord",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-12-02",
       "scheduled_ist": "2026-12-03 07:30",
       "buffer_posts": {
@@ -148,7 +148,7 @@
     },
     "013": {
       "title": "The Polaroid",
-      "status": "scheduled",
+      "status": "posted",
       "prompted": "2026-12-02",
       "scheduled_ist": "2026-12-03 22:30",
       "buffer_posts": {
@@ -168,10 +168,13 @@
     },
     "015": {
       "title": "The Moving Box",
-      "status": "approved",
+      "status": "scheduled",
       "prompted": "2026-12-03",
-      "planned_ist": "2026-12-04 22:30",
-      "note": "approved 2026-12-03; waiting for a Buffer slot (10-post limit) until 013 posts"
+      "scheduled_ist": "2026-12-04 22:30",
+      "buffer_posts": {
+        "facebook": "6b11a51da85095147ed72ba3",
+        "youtube": "6b11a51e2be846653bb91a2f"
+      }
     }
   }
 }
