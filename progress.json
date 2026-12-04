@@ -178,12 +178,12 @@
     },
     "016": {
       "title": "The Porch Wave",
-      "status": "prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-04"
     },
     "017": {
       "title": "The Dorm Room Door",
-      "status": "prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-04"
     }
   }
