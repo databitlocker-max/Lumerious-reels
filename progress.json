@@ -1,5 +1,5 @@
 {
-  "last_prompted": 15,
+  "last_prompted": 17,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -175,6 +175,16 @@
         "facebook": "6b11a51da85095147ed72ba3",
         "youtube": "6b11a51e2be846653bb91a2f"
       }
+    },
+    "016": {
+      "title": "The Porch Wave",
+      "status": "prompt_sent",
+      "prompted": "2026-12-04"
+    },
+    "017": {
+      "title": "The Dorm Room Door",
+      "status": "prompt_sent",
+      "prompted": "2026-12-04"
     }
   }
 }
