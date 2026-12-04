@@ -178,15 +178,25 @@
     },
     "016": {
       "title": "The Porch Wave",
-      "status": "approved",
+      "status": "scheduled",
       "prompted": "2026-12-04",
-      "shift": 300
+      "shift": 300,
+      "scheduled_ist": "2026-12-05 07:30",
+      "buffer_posts": {
+        "facebook": "6b12fd30ff336df634f84b00",
+        "youtube": "6b12fd309220c29b36e5c365"
+      }
     },
     "017": {
       "title": "The Dorm Room Door",
-      "status": "approved",
+      "status": "scheduled",
       "prompted": "2026-12-04",
-      "shift": 300
+      "shift": 300,
+      "scheduled_ist": "2026-12-05 22:30",
+      "buffer_posts": {
+        "facebook": "6b12fd3131ea7d1e8fc88935",
+        "youtube": "6b12fd32806128bcd443697d"
+      }
     }
   }
 }
