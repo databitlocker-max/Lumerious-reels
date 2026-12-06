@@ -210,13 +210,23 @@
     },
     "020": {
       "title": "The Sparkler",
-      "status": "awaiting_approval",
-      "prompted": "2026-12-06"
+      "status": "scheduled",
+      "prompted": "2026-12-06",
+      "scheduled_ist": "2026-12-06 22:30",
+      "buffer_posts": {
+        "facebook": "6b154743b4760ec00e72ff8b",
+        "youtube": "6b1547448f3fff7d72e8611b"
+      }
     },
     "021": {
       "title": "The School Bus Stop",
-      "status": "awaiting_approval",
-      "prompted": "2026-12-06"
+      "status": "scheduled",
+      "prompted": "2026-12-06",
+      "scheduled_ist": "2026-12-07 07:30",
+      "buffer_posts": {
+        "facebook": "6b154745b4760ec00e730271",
+        "youtube": "6b1547468f3fff7d72e863d3"
+      }
     }
   }
 }
