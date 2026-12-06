@@ -210,12 +210,12 @@
     },
     "020": {
       "title": "The Sparkler",
-      "status": "prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-06"
     },
     "021": {
       "title": "The School Bus Stop",
-      "status": "prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-06"
     }
   }
