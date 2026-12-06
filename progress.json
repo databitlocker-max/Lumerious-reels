@@ -1,5 +1,5 @@
 {
-  "last_prompted": 19,
+  "last_prompted": 21,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -207,6 +207,16 @@
       "title": "The Ferris Wheel",
       "status": "prompt_sent",
       "prompted": "2026-12-05"
+    },
+    "020": {
+      "title": "The Sparkler",
+      "status": "prompt_sent",
+      "prompted": "2026-12-06"
+    },
+    "021": {
+      "title": "The School Bus Stop",
+      "status": "prompt_sent",
+      "prompted": "2026-12-06"
     }
   }
 }
