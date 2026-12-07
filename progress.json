@@ -1,5 +1,5 @@
 {
-  "last_prompted": 21,
+  "last_prompted": 23,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -227,6 +227,16 @@
         "facebook": "6b154745b4760ec00e730271",
         "youtube": "6b1547468f3fff7d72e863d3"
       }
+    },
+    "022": {
+      "title": "The Cereal Box Prize",
+      "status": "prompt_sent",
+      "prompted": "2026-12-07"
+    },
+    "023": {
+      "title": "The Kitchen Calendar",
+      "status": "prompt_sent",
+      "prompted": "2026-12-07"
     }
   }
 }
