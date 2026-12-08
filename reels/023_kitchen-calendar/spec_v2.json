@@ -1,0 +1,17 @@
+{
+  "id": "023",
+  "slug": "kitchen-calendar",
+  "title": "The Kitchen Calendar",
+  "clips": ["clip1_gemini.mp4", "clip2_gemini.mp4"],
+  "hook_size": 80,
+  "hook": [[["Mom's calendar,", 0]], [["through ", 0], ["grown-up eyes", 1]]],
+  "captions": [
+    {"start": 1.9, "end": 5.6, "lines": [[["I always thought", 0]], [["I was the one…", 0]]]},
+    {"start": 5.9, "end": 11.4, "lines": [[["holding my life", 0]], [["together.", 0]]]},
+    {"start": 12.4, "end": 15.4, "lines": [[["Then I saw", 0]], [["Mom's calendar", 1], [".", 0]]]},
+    {"start": 15.6, "end": 18.4, "lines": [[["Every dentist visit.", 0]], [["Every recital.", 0]]]},
+    {"start": 18.6, "end": 21.3, "lines": [[["Every birthday…", 0]], [["in ", 0], ["her handwriting", 1], [".", 0]]]},
+    {"start": 21.5, "end": 24.1, "lines": [[["Someone has been quietly", 0]], [["holding your", 0]], [["whole life together", 1], [".", 0]]]}
+  ],
+  "share": [[["Send this to the one", 0]], [["who kept ", 0], ["your calendar", 1], [".", 0]]]
+}
