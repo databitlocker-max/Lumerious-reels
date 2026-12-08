@@ -1,0 +1,20 @@
+{
+  "id": "024",
+  "slug": "toolbox",
+  "title": "The Toolbox",
+  "clips": [{"file": "scene_gemini.mp4", "start": 0.0, "end": 10.0}],
+  "music": "../../brand/music/lumerious_theme.wav",
+  "music_start": 8.3,
+  "hook": [[["Dad never said it.", 0]], [["He just ", 0], ["fixed it.", 1]]],
+  "closing": [
+    [["Every tool in it fixed", 0]],
+    [["something you never knew", 0]],
+    [["was broken.", 0]],
+    [["Some people's love looks", 0]],
+    [["like ", 0], ["quiet repairs.", 1]]
+  ],
+  "closing_y": 220, "closing_size": 54, "closing_step": 70,
+  "closing_at": 2.6,
+  "hook_out": 2.0,
+  "end_card": "hook"
+}

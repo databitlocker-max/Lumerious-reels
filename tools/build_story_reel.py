@@ -36,16 +36,16 @@ def line(segs, size, path, y, im):
         x += f.getlength(t)
 
 
-def text_card(hook, closing):
+def text_card(hook, closing, cy=1230, csize=58, cstep=78):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if hook:
         line(hook[0], 92, BOLD, 250, im)
         if len(hook) > 1:
             line(hook[1], 60, MED, 365, im)
     if closing:
-        y = 1230
+        y = cy
         for segs in closing:
-            line(segs, 58, BOLD, y, im); y += 78
+            line(segs, csize, BOLD, y, im); y += cstep
         sig = ImageFont.truetype(MED, 26)
         ImageDraw.Draw(im).text(((W - sig.getlength("LUMERIOUS")) / 2, y + 14), "LUMERIOUS", font=sig,
                                 fill=(255, 255, 255, 200), stroke_width=1, stroke_fill=(0, 0, 0, 120))
@@ -69,19 +69,25 @@ def build(spec_path):
                   f"unsharp=5:5:0.5:3:3:0,eq=brightness=0.025:contrast=1.03:saturation=1.10:gamma=1.05,"
                   f"setsar=1,settb=1/{FPS},format=yuv420p[v{i}]")
         fc.append(f"[{i}:a]aresample=48000,volume=0.30[a{i}]")
-    fc.append(f"[v0][v1]xfade=transition=fade:duration={XF}:offset={lens[0] - XF},tpad=stop_mode=clone:stop_duration={HOLD + 0.2}[v]")
-    fc.append(f"[a0][a1]acrossfade=d={XF},apad=pad_dur={HOLD + 0.2}[amb]")
+    if len(clips) == 1:
+        fc.append(f"[v0]tpad=stop_mode=clone:stop_duration={HOLD + 0.2}[v]")
+        fc.append(f"[a0]apad=pad_dur={HOLD + 0.2}[amb]")
+    else:
+        fc.append(f"[v0][v1]xfade=transition=fade:duration={XF}:offset={lens[0] - XF},tpad=stop_mode=clone:stop_duration={HOLD + 0.2}[v]")
+        fc.append(f"[a0][a1]acrossfade=d={XF},apad=pad_dur={HOLD + 0.2}[amb]")
     music = os.path.join(outdir, spec["music"])
     ins += ["-i", music]
     mi = len(clips)
-    fc.append(f"[{mi}:a]aresample=48000,volume=1.0[mus];[amb][mus]amix=inputs=2:normalize=0:duration=first,"
+    mstart = spec.get("music_start", 0)
+    fc.append(f"[{mi}:a]atrim=start={mstart},asetpts=PTS-STARTPTS,afade=in:st=0:d=0.3,aresample=48000,volume=1.0[mus];[amb][mus]amix=inputs=2:normalize=0:duration=first,"
               f"loudnorm=I=-15:TP=-1.5:LRA=9,afade=in:st=0:d=0.3,afade=out:st={total - 0.8}:d=0.8[a]")
     run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
          "-t", f"{total}", "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-c:a", "pcm_s16le", P("main.mov")])
 
     text_card(spec["hook"], None).save(P("hook.png"))
-    text_card(None, spec["closing"]).save(P("closing.png"))
-    end_card = text_card(spec["hook"], spec["closing"])
+    cy, cs, cst = spec.get("closing_y", 1230), spec.get("closing_size", 58), spec.get("closing_step", 78)
+    text_card(None, spec["closing"], cy, cs, cst).save(P("closing.png"))
+    end_card = text_card(spec["hook"], None if spec.get("end_card") == "hook" else spec["closing"], cy, cs, cst)
 
     # cover = the final frame with hook + closing line
     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{main - 0.3:.2f}", "-i", P("main.mov"), "-frames:v", "1", "-update", "1", P("last.png")])
@@ -91,7 +97,7 @@ def build(spec_path):
     ch = spec.get("closing_at", main - 1.2)
     fc = ["[0:v]format=yuv420p[s0]",
           f"[1]format=rgba,fade=out:st={spec.get('hook_out', 2.2)}:d=0.35:alpha=1[h];[s0][h]overlay[s1]",
-          f"[2]format=rgba,fade=in:st={ch}:d=0.6:alpha=1[c];[s1][c]overlay=y='10*max(0\\,1-(t-{ch})/0.6)':eval=frame[s2]",
+          f"[2]format=rgba,fade=in:st={ch}:d=0.6:alpha=1{',fade=out:st=' + str(round(main - 0.5, 2)) + ':d=0.4:alpha=1' if spec.get('end_card') == 'hook' else ''}[c];[s1][c]overlay=y='10*max(0\\,1-(t-{ch})/0.6)':eval=frame[s2]",
           f"[3]format=rgba,fade=in:st={main}:d=0.5:alpha=1[h2];[s2][h2]overlay,format=yuv420p[v]"]
     out = os.path.join(outdir, f"{spec['id']}_{spec['slug']}_story.mp4")
     run(["ffmpeg", "-v", "error", "-y", "-i", P("main.mov"),
