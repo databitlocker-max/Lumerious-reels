@@ -1,5 +1,7 @@
 # Lumerious — Project Playbook (end to end)
 
+> **Format change, 8 Dec 2026 (owner approved):** Lumerious moved from the Kaia text-block reel (v1) to the **Quote format**: a calm scene with one gentle action and one plain line. `STYLE_GUIDE.md`, `prompts/gemini_prompt_template.md`, `tools/build_quote_reel.py` and `CLAUDE.md` describe it and win over anything older below. Reasons: viewers could not read a long lesson and watch the action at once; quotes must be understood in one second; the text should feel part of the scene. Reels 001–021 used v1; 022, 023 and 025 were prompted in v1 and are not produced.
+
 Last updated: 28 Nov 2026. This file explains the whole Lumerious reel system: what it is, who does what, every step, every rule, and why each decision was made.
 Companion files: `STYLE_GUIDE.md` (the locked look), `CLAUDE.md` (short rules for Claude), `prompts/gemini_prompt_template.md`, `tools/build_reel.py`.
 
