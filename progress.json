@@ -242,8 +242,10 @@
     },
     "024": {
       "title": "The Toolbox",
-      "status": "prompt_sent",
-      "prompted": "2026-12-08"
+      "status": "scene_prompt_sent",
+      "prompted": "2026-12-08",
+      "format": "scene_test",
+      "scene_prompted": "2026-12-08"
     },
     "025": {
       "title": "The Mixtape",
