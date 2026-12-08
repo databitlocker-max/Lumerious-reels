@@ -1,5 +1,5 @@
 {
-  "last_prompted": 23,
+  "last_prompted": 25,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -237,6 +237,16 @@
       "title": "The Kitchen Calendar",
       "status": "prompt_sent",
       "prompted": "2026-12-07"
+    },
+    "024": {
+      "title": "The Toolbox",
+      "status": "prompt_sent",
+      "prompted": "2026-12-08"
+    },
+    "025": {
+      "title": "The Mixtape",
+      "status": "prompt_sent",
+      "prompted": "2026-12-08"
     }
   }
 }
