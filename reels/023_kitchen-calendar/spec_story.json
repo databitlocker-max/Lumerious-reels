@@ -1,0 +1,12 @@
+{
+  "id": "023",
+  "slug": "kitchen-calendar",
+  "title": "The Kitchen Calendar",
+  "clips": [
+    {"file": "clip1_gemini.mp4", "start": 1.0, "end": 10.0},
+    {"file": "clip2_gemini.mp4", "start": 0.0, "end": 10.0}
+  ],
+  "music": "music_original.wav",
+  "hook": [[["Mom's calendar", 0]], [["through ", 0], ["grown-up eyes", 1]]],
+  "closing": [[["Someone has been quietly", 0]], [["holding your ", 0], ["whole life", 1]], [["together.", 0]]]
+}

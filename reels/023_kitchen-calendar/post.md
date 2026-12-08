@@ -27,5 +27,5 @@ Send this to the one who kept your calendar. 🤍
 What's one thing your mom always remembered for you? 👇
 
 ## Publishing
-- Thumbnail offset: 25166 ms (final card: hook + share line)
+- Thumbnail offset: 20500 ms (story version, final card: hook + closing line)
 - AI-generated: yes
