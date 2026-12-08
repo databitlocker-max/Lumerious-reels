@@ -242,10 +242,16 @@
     },
     "024": {
       "title": "The Toolbox",
-      "status": "scene_prompt_sent",
+      "status": "scheduled",
       "prompted": "2026-12-08",
-      "format": "scene_test",
-      "scene_prompted": "2026-12-08"
+      "format": "quote",
+      "scene_prompted": "2026-12-08",
+      "scheduled_ist": "2026-12-08 22:30",
+      "video": "024_toolbox_quote.mp4",
+      "buffer_posts": {
+        "facebook": "6b182ea95f257031037a8222",
+        "youtube": "6b182ea54e4e60248b51c3c0"
+      }
     },
     "025": {
       "title": "The Mixtape",
