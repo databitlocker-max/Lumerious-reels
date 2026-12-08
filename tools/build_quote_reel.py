@@ -19,6 +19,33 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
+LORA = os.path.join(os.path.dirname(__file__), "..", "brand", "fonts", "Lora-Variable.ttf")
+LORA_I = os.path.join(os.path.dirname(__file__), "..", "brand", "fonts", "Lora-Italic-Variable.ttf")
+CREAM, WARM_AMBER = (255, 244, 226, 238), (255, 208, 140, 240)
+
+
+def natural_card(lines, size, y_center, step):
+    """Soft serif text that sits in the scene: cream + warm-amber italic, glow-like shadow, no hard outline."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    reg = ImageFont.truetype(LORA, size); reg.set_variation_by_name("Medium")
+    ita = ImageFont.truetype(LORA_I, size + 4); ita.set_variation_by_name("SemiBold Italic")
+    y = y_center - step * len(lines) / 2
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ds = ImageDraw.Draw(sh); dt = ImageDraw.Draw(im)
+    for segs in lines:
+        width = sum((ita if a else reg).getlength(t) for t, a in segs); x = (W - width) / 2
+        for t, a in segs:
+            f = ita if a else reg
+            ds.text((x, y + 3), t, font=f, fill=(20, 10, 0, 170))
+            dt.text((x, y), t, font=f, fill=WARM_AMBER if a else CREAM)
+            x += f.getlength(t)
+        y += step
+    sh = sh.filter(ImageFilter.GaussianBlur(14))
+    sig = ImageFont.truetype(LORA, 26); sig.set_variation_by_name("Medium")
+    ImageDraw.Draw(sh).text(((W - sig.getlength("L U M E R I O U S")) / 2, y + 18), "L U M E R I O U S", font=sig, fill=(255, 244, 226, 170))
+    sh.alpha_composite(im)
+    return sh
+
+
 def quote_card(lines, size, y_center, step):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     f = ImageFont.truetype(BOLD, size)
@@ -56,7 +83,9 @@ def build(spec_path):
           f"unsharp=5:5:0.4:3:3:0,format=yuv420p")
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(seg_s), "-t", str(seg_e - seg_s), "-i", src, "-vf", vf,
          "-t", f"{total}", "-an", "-c:v", "libx264", "-preset", "slow", "-crf", "14", P("bg.mp4")])
-    quote_card(spec["lines"], spec.get("size", 76), spec.get("y_center", 760), spec.get("step", 96)).save(P("quote.png"))
+    natural = spec.get("text_style") == "natural"
+    card = natural_card if natural else quote_card
+    card(spec["lines"], spec.get("size", 76), spec.get("y_center", 760), spec.get("step", 96)).save(P("quote.png"))
     # cover = middle frame with the line
     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{total / 2:.2f}", "-i", P("bg.mp4"), "-frames:v", "1", "-update", "1", P("mid.png")])
     cov = Image.open(P("mid.png")).convert("RGBA"); cov.alpha_composite(Image.open(P("quote.png")))
@@ -65,10 +94,12 @@ def build(spec_path):
     out = os.path.join(outdir, f"{spec['id']}_{spec['slug']}_quote.mp4")
     run(["ffmpeg", "-v", "error", "-y", "-i", P("bg.mp4"), "-loop", "1", "-framerate", str(FPS), "-t", f"{total}", "-i", P("quote.png"),
          "-i", music, "-filter_complex",
-         f"[1]format=rgba,fade=in:st=0.2:d=0.5:alpha=1[q];[0][q]overlay,fade=out:st={total - 0.5}:d=0.5,format=yuv420p[v];"
+         (f"[1]format=rgba,gblur=sigma=0.7,fade=in:st=0.3:d=1.2:alpha=1[q];[0][q]overlay=x=0:y='14-14*t/{total}',"
+          f"noise=alls=5:allf=t,fade=out:st={total - 0.5}:d=0.5,format=yuv420p[v];" if natural else
+          f"[1]format=rgba,fade=in:st=0.2:d=0.5:alpha=1[q];[0][q]overlay,fade=out:st={total - 0.5}:d=0.5,format=yuv420p[v];") +
          f"[2:a]atrim=start={spec.get('music_start', 0)},asetpts=PTS-STARTPTS,afade=in:st=0:d=0.4,"
          f"afade=out:st={total - 1.2}:d=1.2,loudnorm=I=-15:TP=-1.5:LRA=9[a]",
-         "-map", "[v]", "-map", "[a]", "-t", f"{total}", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
+         "-map", "[v]", "-map", "[a]", "-t", f"{total}", "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-maxrate", "9M", "-bufsize", "18M",
          "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", P("out.mp4")])
     shutil.move(P("out.mp4"), out)
     print(json.dumps({"video": out, "duration": total, "thumbnail_offset_ms": int(total / 2 * 1000)}))

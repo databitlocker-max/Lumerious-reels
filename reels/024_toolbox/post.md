@@ -1,12 +1,12 @@
-# 024 — The Toolbox (scene-format test)
+# 024 — The Toolbox (quote format)
 
-**Lesson:** Every tool in it fixed something you never knew was broken. Some people's love looks like quiet repairs.
+**Quote on screen:** Dad never said "I love you." He just fixed everything.
 
 ## YouTube Shorts title
 Dad Never Said It. He Just Fixed It. 🧰 #shorts
 
 ## YouTube description
-Every tool in it fixed something you never knew was broken. Some people's love looks like quiet repairs. 🧰
+Dad never said "I love you." He just fixed everything. 🧰
 
 Send this to the one who always fixed things for you.
 
@@ -21,5 +21,6 @@ Send this to the one who always fixed things for you. 🧰🤍
 What's one thing your dad fixed for you without saying a word? 👇
 
 ## Publishing
-- Thumbnail offset: 11899 ms (final frame: hook)
+- Video: 024_toolbox_quote.mp4 (12 s)
+- Thumbnail offset: 6000 ms (middle frame, quote on screen)
 - AI label: on
