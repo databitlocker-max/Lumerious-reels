@@ -20,7 +20,7 @@ When the owner says **"next"** (or asks for the next prompt): take the next Sr N
 2. **Edit (when the owner uploads the Gemini clip).** Copy it to `reels/NNN_slug/scene_gemini.mp4`. Write `spec_quote.json` like `reels/024_toolbox/spec_quote.json`:
    - lines: the plain set-up and amber payoff (STYLE_GUIDE §4), 2–4 lines, payoff segments flagged 1;
    - calm_start / calm_end: the clip stretch to use (usually 0 → 7.2 s), so the action plays at about 0.6× over 12 s;
-   - keep size 74, y_center 330, step 94, text_style "natural", music and music_start as in 024.
+   - keep size 74, y_center 500 (feed-safe, since 9 Dec 2026), step 94, text_style "natural", music and music_start as in 024.
    Run `python3 tools/build_quote_reel.py reels/NNN_slug/spec_quote.json`. Check frames at 0.8, 4, 8 and 11.3 s (STYLE_GUIDE §7): the text must never touch the action, a head or a hand, and the file must be under 100 MB. Fix the spec if not. Send the video and `cover_quote.png` to the owner for approval. Write `post.md`, SEO-optimised per `STYLE_GUIDE.md` §8 (keywords, YouTube title, YouTube description, Facebook caption).
 3. **Publish (only after the owner says "approved").** Commit the reel folder and push to `main`. Schedule with Buffer (organization "My organization", `6b08675e04b6403758bb1971`):
    - Lumerious Facebook page `6b0a90de8541f09ecbd07008`: `metadata.facebook.type = reel`. **Always add the thumbnail on Facebook:** video asset `thumbnailOffset` (cover frame) + `title`, then `get_post` to verify the thumbnail is set before confirming (see PROJECT_PLAYBOOK §5.4).

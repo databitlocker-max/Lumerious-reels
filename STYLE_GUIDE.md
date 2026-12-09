@@ -30,7 +30,7 @@ Why: viewers could not read a long lesson and watch the action at the same time.
 | Payoff lines | Lora SemiBold Italic | 78 px | warm amber `#FFD08C` at 94 % |
 | Signature | Lora Medium, spaced caps "L U M E R I O U S" | 26 px | cream at 67 % |
 
-- Centred, block centre at y 330, line step 94 px, 2–4 lines. Signature 18 px under the last line.
+- Centred, block centre at y 500, line step 94 px, 2–4 lines. (Moved down from 330 on 9 Dec 2026, owner request: at 330 the first lines were cut off in the Facebook 4:5 feed crop, which shows only y 285–1635. At 500 the whole line sits inside it.) Signature 18 px under the last line.
 - No outline. Soft warm glow shadow (blur 14). Text blurred 0.7 and under the same film grain as the video, so it sits in the scene.
 - Fades in from 0.3 s over 1.2 s, drifts up 14 px across the reel, and stays to the end.
 
