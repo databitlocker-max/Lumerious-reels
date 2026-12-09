@@ -1,31 +1,38 @@
-# 023 — The Kitchen Calendar (v2 story pilot)
+# 023 — The Kitchen Calendar (quote format)
 
-**Lesson:** Every square is filled in her handwriting: dentist, practice, birthdays. Someone has been quietly holding your whole life together.
+**Lesson:** The Kitchen Calendar: Every square is filled in her handwriting: dentist, practice, birthdays. Someone has been quietly holding your whole life together.
 
-## Keywords
-- Primary: mom's calendar
-- Secondary: appreciating mom, moms do everything, gratitude for parents
+**Quote on screen:** Every square in Mom's writing. She held it all together.
+
+**Keywords:** primary *mom holds the family together*; secondary *appreciate your mom*, *mother's love*, *life lesson*
 
 ## YouTube Shorts title
-Mom's Calendar 🤍 She Held My Whole Life Together #shorts
+Mom Holds the Whole Family Together 📅 #shorts
 
 ## YouTube description
-I always thought I was the one holding my life together… then I saw Mom's calendar. 🤍
+A short animated life lesson about the mom who quietly holds the whole family together. 📅
 
-Every dentist visit. Every recital. Every birthday, in her handwriting. Someone has been quietly holding your whole life together.
+The Kitchen Calendar: Every square is filled in her handwriting: dentist, practice, birthdays. Someone has been quietly holding your whole life together.
 
-Send this to the one who kept your calendar.
+Who kept your family's calendar when you were growing up?
 
-#mom #gratitude #family #lumerious #shorts
+Lumerious: one animated life lesson every day. Subscribe for daily reminders to appreciate the people you love.
+
+#mom #mothers #appreciateyourmom #lumerious #shorts
 
 ## Facebook caption
-Send this to the one who kept your calendar. 🤍
+A life lesson about the mom who quietly holds the whole family together. 📅🤍
 
-#mom #gratitude #family #lumerious
+The Kitchen Calendar: Every square is filled in her handwriting: dentist, practice, birthdays. Someone has been quietly holding your whole life together.
+
+Send this to the one who kept track of everything for you.
+
+#lifelessons #appreciateyourmom #mothers #lumerious
 
 ## Pinned first comment
-What's one thing your mom always remembered for you? 👇
+Who was the keeper of the calendar in your house? Tell them thank you today. 👇
 
 ## Publishing
-- Thumbnail offset: 20500 ms (story version, final card: hook + closing line)
-- AI-generated: yes
+- Video: 023_kitchen-calendar_quote.mp4 (12 s)
+- Thumbnail offset: 6000 ms (middle frame, quote on screen)
+- AI label: on

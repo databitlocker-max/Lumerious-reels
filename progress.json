@@ -230,18 +230,22 @@
     },
     "022": {
       "title": "The Cereal Box Prize",
-      "status": "quote_prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-07",
       "format": "quote",
-      "quote_prompted": "2026-12-09"
+      "quote_prompted": "2026-12-09",
+      "video": "022_cereal-box-prize_quote.mp4",
+      "built": "2026-12-09"
     },
     "023": {
       "title": "The Kitchen Calendar",
-      "status": "quote_prompt_sent",
+      "status": "awaiting_approval",
       "prompted": "2026-12-07",
       "format": "quote",
       "v2_prompted": "2026-12-08",
-      "quote_prompted": "2026-12-09"
+      "quote_prompted": "2026-12-09",
+      "video": "023_kitchen-calendar_quote.mp4",
+      "built": "2026-12-09"
     },
     "024": {
       "title": "The Toolbox",
