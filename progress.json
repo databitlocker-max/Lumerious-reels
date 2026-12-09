@@ -230,15 +230,18 @@
     },
     "022": {
       "title": "The Cereal Box Prize",
-      "status": "prompt_sent",
-      "prompted": "2026-12-07"
+      "status": "quote_prompt_sent",
+      "prompted": "2026-12-07",
+      "format": "quote",
+      "quote_prompted": "2026-12-09"
     },
     "023": {
       "title": "The Kitchen Calendar",
-      "status": "v2_prompt_sent",
+      "status": "quote_prompt_sent",
       "prompted": "2026-12-07",
-      "format": "v2",
-      "v2_prompted": "2026-12-08"
+      "format": "quote",
+      "v2_prompted": "2026-12-08",
+      "quote_prompted": "2026-12-09"
     },
     "024": {
       "title": "The Toolbox",
