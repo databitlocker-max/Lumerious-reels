@@ -1,9 +1,13 @@
-# Lumerious Story Cards renderer (prototype). Usage: cards.py spec.json
+# Lumerious Story Cards renderer: 5 stills -> 19.8 s video with the locked music (no voice).
+# Normally run through tools/build_story_reel.py. Usage: build_cards_reel.py spec_cards.json [out.mp4]
 import json, sys, os, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 spec=json.load(open(sys.argv[1])); base=os.path.dirname(os.path.abspath(sys.argv[1]))
 W,H,FPS=1080,1920,30; XF=0.6
-FONT=spec['font_dir']
+REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONT=os.path.join(REPO,'brand','fonts')
+MUSIC=os.path.join(REPO,'brand','music','lumerious_cards_theme.wav')
+OUT=sys.argv[2] if len(sys.argv)>2 else os.path.join(base,spec['out'])
 def font(italic,wt,size):
     f=ImageFont.truetype(os.path.join(FONT,'Lora-Italic-Variable.ttf' if italic else 'Lora-Variable.ttf'),size)
     try: f.set_variation_by_axes([wt])
@@ -56,9 +60,9 @@ def frame_card(i,lt):
         a=(s[...,3:]/255)*ta*0.55; arr=arr*(1-a)+s[...,:3]*a
         a=(o[...,3:]/255)*ta; arr=arr*(1-a)+o[...,:3]*a
     return arr
-cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',spec['music'],
+cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',MUSIC,
      '-map','0:v','-map','1:a','-c:v','libx264','-profile:v','high','-preset','veryfast','-crf','19','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p',
-     '-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',os.path.join(base,spec['out'])]
+     '-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',OUT]
 pp=subprocess.Popen(cmd,stdin=subprocess.PIPE)
 NF=int(TOTAL*FPS)
 for f in range(NF):

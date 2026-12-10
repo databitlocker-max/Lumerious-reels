@@ -1,8 +1,10 @@
 # Storyteller narration: a spoken script that goes beyond the on-screen text, one natural clause per card.
-# usage: vo_story.py voice speed music.wav out.wav script.json   (script: [[card, text, extra_delay], ...])
+# LOCKED voice: af_bella, speed 1.04 (owner, 11 Dec 2026). Normally run via tools/build_story_reel.py.
+# usage: voiceover_mix.py voice speed music.wav out.wav narration.json   (narration: [[card_index, text, extra_delay], ...]; extra_delay -1 = follow the previous line on the same card)
 import sys, json, numpy as np, soundfile as sf, scipy.signal as ss
 from kokoro_onnx import Kokoro
-D='/tmp/claude-0/-home-claude-lumerious-reels/df1628ef-e3d4-5b1e-a385-763babe5fc1d/scratchpad/kok/'
+import os
+D=os.path.expanduser('~/.cache/lumerious/kokoro/')   # filled by tools/setup_voice.sh
 voice,speed,mus,out,scr=sys.argv[1],float(sys.argv[2]),sys.argv[3],sys.argv[4],sys.argv[5]
 k=Kokoro(D+'onnx/model.onnx',D+'voices.npz'); SR=44100
 script=json.load(open(scr)); B=0.9; card=[0,4*B,8*B,12*B,16*B,22*B]

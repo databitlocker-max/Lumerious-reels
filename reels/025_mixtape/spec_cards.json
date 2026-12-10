@@ -3,8 +3,6 @@
  "slug": "mixtape",
  "title": "The Mixtape",
  "out": "025_mixtape_cards.mp4",
- "font_dir": "/home/claude/lumerious-reels/brand/fonts",
- "music": "music_cards.wav",
  "size": 74,
  "pay_size": 84,
  "step": 98,
@@ -83,6 +81,5 @@
    ],
    "sig": 1
   }
- ],
- "music_note": "compose_music_cards.py variant 44 (Ambient Glow + soft piano pulse, 66.7 BPM, 4 beats per card, 6 on the last)"
+ ]
 }

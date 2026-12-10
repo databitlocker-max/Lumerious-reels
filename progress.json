@@ -272,11 +272,14 @@
     },
     "025": {
       "title": "The Mixtape",
-      "status": "quote_prompt_sent",
+      "status": "built_awaiting_approval",
       "prompted": "2026-12-08",
-      "format": "quote",
+      "format": "story_cards",
       "quote_prompted": "2026-12-10",
-      "planned_line": "They waited hours / for your song. / That's how much / you mattered."
+      "planned_line": "They waited hours / for your song. / That's how much / you mattered.",
+      "built": "2026-12-11",
+      "video": "025_mixtape_story.mp4",
+      "thumbnail_offset_ms": 16400
     },
     "026": {
       "title": "The Drive-In Movie",
@@ -284,7 +287,8 @@
       "prompted": "2026-12-10",
       "format": "quote",
       "quote_prompted": "2026-12-10",
-      "planned_line": "You can't stop / the rain. / But you can / bring a blanket."
+      "planned_line": "You can't stop / the rain. / But you can / bring a blanket.",
+      "note": "Gemini quote prompt sent 10 Dec; to be redone in Story Cards format"
     }
   }
 }

@@ -1,56 +1,62 @@
-# Lumerious — Locked Reel Style Guide (Quote format, adopted 8 Dec 2026)
+# Lumerious — Locked Reel Style Guide (Story Cards format, locked 11 Dec 2026)
 
-This is the Lumerious identity. Every reel must follow it exactly so the audience recognises a Lumerious reel before reading the name.
-Reference reel: `reels/024_toolbox/024_toolbox_quote.mp4` (approved by the owner on 8 Dec 2026).
-Builder: `tools/build_quote_reel.py` with `"text_style": "natural"`. Do not change these values per reel.
-The old Kaia text-block format (v1, `tools/build_reel.py`) is retired; reels 001–021 used it.
+This is the Lumerious identity. Every reel must follow it exactly.
+Reference reel: `reels/025_mixtape/025_mixtape_story.mp4` (owner locked the music, voice, speaking style and narration rules on 11 Dec 2026).
+Build: `python3 tools/build_story_reel.py reels/NNN_slug` (after `bash tools/setup_voice.sh` once per session). Never hand-edit a reel.
+Retired: the Quote format (8–10 Dec 2026, Gemini clip + one line, `tools/build_quote_reel.py`) and the Kaia v1 format (001–021).
 
-Why: viewers could not read a long lesson and watch the action at the same time. Now there is one simple line to read and one gentle action to watch, in separate parts of the frame.
+Why: Gemini video was unreliable. Five still illustrations, one connected sentence across them, a warm narrator who talks to the viewer, and soft music feel human and are fully repeatable.
 
 ## 1. Format
 | Item | Value |
 |---|---|
-| Aspect ratio / size | 9:16, 1080 × 1920 |
-| Frame rate | 30 fps (clip slowed to about 0.6×, in-between frames interpolated) |
-| Length | 12 s (`calm_start` to `calm_end` of the Gemini clip, usually 0 → 7.2 s, stretched to 12 s) |
-| Encode | H.264 High, CRF 19, max 9 Mbit/s (keeps the file well under GitHub's 100 MB limit), AAC 192 kbps, −15 LUFS |
-| Platforms | Facebook Reels, YouTube Shorts |
+| Size | 9:16, 1080 × 1920, 30 fps |
+| Cards | exactly 5 stills. Durations 3.6, 3.6, 3.6, 3.6, 5.4 s (4 beats each, 6 on the last) = 19.8 s. Never change. |
+| Motion | slow 5.5 % push-in per card, 0.6 s soft cross-fade, drifting warm dust, light film grain, soft vignette, fade in 0.5 s / out 0.8 s |
+| Encode | H.264 High CRF 19 (max 9 Mbit/s), AAC 192 kbps, −14 LUFS |
+| Cover | card 5 with its text on screen; `cover_cards.png`; thumbnail offset = printed by the build (16400 ms) |
 
-## 2. Scene
-- A calm, warm, everyday place with one key object. Kaia is optional; people may be shown only by hands, arms or from behind.
-- ONE gentle action (for example hands fixing, folding, wrapping, setting a plate). No cuts, no fast moves.
-- The action and key object stay in the lower half. The top 35 % is calm negative space (ceiling, sky, wall) for the text.
-- Gemini clip framing: scaled to 1220 × 2170, cropped from the top (this frames out the Gemini mark at the bottom), slow 3.5 % push-in.
-- Grade: brightness +0.01, contrast 1.03, saturation 1.08, gamma 1.04, highlights capped at 0.86 (soft dim for text), light unsharp.
+## 2. Images (made by Claude; generation method being decided with the owner, 11 Dec 2026)
+- Warm lo-fi storybook illustration, painterly gouache, film grain, midnight navy + warm amber, cosy, nostalgic, hopeful. US setting.
+- Upper half calm and empty (wall, sky, soft blur) for the text; subject in the lower half, centred. No text in the images. No clear faces: people from behind, silhouettes or hands.
+- The 5 images tell one tiny story: 1 the place/object · 2 the person · 3 the action · 4 the loving detail · 5 the result.
+- Images are cropped to 9:16 in the build; per card only `x` (0–1 horizontal crop) and `fy` (0–1 vertical) may be set, to keep the text clear of objects.
 
-## 3. Text (one line, said simply)
+## 3. On-screen text
 | Element | Font | Size | Colour |
 |---|---|---|---|
-| Set-up lines | Lora Medium | 74 px | warm cream `#FFF4E2` at 93 % |
-| Payoff lines | Lora SemiBold Italic | 78 px | warm amber `#FFD08C` at 94 % |
-| Signature | Lora Medium, spaced caps "L U M E R I O U S" | 26 px | cream at 67 % |
+| Lines | Lora Medium | 74 px | warm cream `#FFF4E2` |
+| Payoff (last line of card 5) | Lora SemiBold Italic | 84 px | warm amber `#FFD08C` |
+| Signature (card 5 only) | Lora Medium, "L U M E R I O U S" | 26 px | cream, 67 % |
+- Centred, block centre y 470, line step 98 px, 1–3 lines per card. Soft warm glow shadow, slight blur, under the grain. Fades in 0.25–0.95 s with a 14 px rise.
+- Must never touch an object, a head or a hand (check every card).
 
-- Centred, block centre at y 500, line step 94 px, 2–4 lines. (Moved down from 330 on 9 Dec 2026, owner request: at 330 the first lines were cut off in the Facebook 4:5 feed crop, which shows only y 285–1635. At 500 the whole line sits inside it.) Signature 18 px under the last line.
-- No outline. Soft warm glow shadow (blur 14). Text blurred 0.7 and under the same film grain as the video, so it sits in the scene.
-- Fades in from 0.3 s over 1.2 s, drifts up 14 px across the reel, and stays to the end.
+### Writing the on-screen text (STYLE_GUIDE §3 rule)
+- Cards 1–4 are ONE connected sentence that opens with a relatable hook ("Remember when someone / waited by the radio for hours, / just to record your favorite song, / and drew a tiny heart on the label?").
+- Card 5 = a short set-up in cream + the amber payoff ("Some people never say “you matter.” / *They just show it.*").
+- Plain everyday US English, about 25–32 words total, each card readable in under 2 seconds, matching its image.
 
-## 4. Writing the line
-- Plain, everyday US English that is understood in one second. No riddles, no metaphors to decode.
-- A set-up and a payoff, for example: "Dad never said / “I love you.” / *He just fixed / everything.*"
-- 6–12 words in total. The payoff (amber italic) is the emotional point.
-- It must match what the viewer sees in the scene.
+## 4. Music (LOCKED)
+`brand/music/lumerious_cards_theme.wav` ("Ambient Glow + soft piano pulse": E♭ major, 66.7 BPM, warm pads, soft muffled piano on every beat, original and owned; source `brand/music/compose_cards_theme.py` variant 44). Used unchanged on every reel; ducked about 40 % under the voice. No chimes, no high or sudden notes.
 
-## 5. Music
-`brand/music/lumerious_theme.wav` (original, owned), from 8.3 s, fade in 0.4 s, fade out over the last 1.2 s. No clip audio.
+## 5. Voice (LOCKED): Bella
+- Kokoro-82M (Apache-2.0, free, commercial use allowed), voice `af_bella`, speed 1.04. Set up with `tools/setup_voice.sh`.
+- Mix chain (in `tools/voiceover_mix.py`, do not change): high-pass 80 Hz, light warmth, softened sibilance, small room, quiet room tone, soft breath before a new thought, music ducking, final −14 LUFS.
 
-## 6. Cover / thumbnail
-The middle frame (6 s) with the line on screen, saved as `cover_quote.png`. Buffer thumbnail offset = 6000 ms.
+## 6. Speaking style and narration (LOCKED) — `narration.json`
+Bella does NOT read the screen. She talks to one viewer like a warm friend sharing a memory, so they feel connected.
+- **Card 1: a personal hook to the viewer**, short and warm, e.g. "Hey… do you remember this?"
+- **Cards 2–4: retell the on-screen line in fuller, spoken words and add ONE small emotional or sensory detail** the screen does not show ("…for hours, just waiting…", "…so they wouldn't miss your song.", "…Just for you.").
+- **Card 5: say the payoff close to the screen words, then add a short personal echo** that turns it to the viewer ("Some people will never say, you matter. They just show you. Every single time.").
+- Second person ("you"), contractions, simple words, ellipses ("…") for natural pauses. Never contradict the screen; same meaning, never a different story. No hashtags, no page name, no call to action.
+- Length: 40–50 spoken words. Each card's line must end by about 0.3 s after the next card starts; the last line must end by 19.3 s. The build prints the timings: if a line overruns, shorten its words (never change the speed).
+- Format: `[[card_index 0-4, "text", 0], ...]`; a second sentence on the same card uses `-1` as the third value.
 
 ## 7. Check before sending for approval
-Frames at 0.8, 4, 8 and 11.3 s: the text must never touch the action, a head or a hand; the Gemini mark must be out of frame; the file must be under 100 MB.
+Frames in the middle of each card (1.8, 5.4, 9.0, 12.6, 17.5 s): text clear of every object, head and hand; text readable; narration timings inside the limits; file under 100 MB.
 
 ## 8. Posting
-- Facebook: Reel. YouTube: Short, category People & Blogs (22), AI-generated = true, made for kids = false.
+- Facebook: Reel. YouTube: Short, category People & Blogs (22), AI-generated = true (AI images and AI voice), made for kids = false.
 - Every reel's copy is SEO-optimised and written to be found in YouTube and Facebook search (owner decision, 28 Nov 2026). Rules below.
 
 ### 8.1 Keywords (first, before any copy)
@@ -76,4 +82,4 @@ Frames at 0.8, 4, 8 and 11.3 s: the text must never touch the action, a head or 
 4. 3–5 hashtags: one broad (`#lifelessons`), 2–3 specific topic tags, and always `#lumerious`. Avoid only-crowded tags like `#family` or `#love` on their own.
 
 ### 8.5 post.md layout
-`# NNN — Title`, then **Lesson**, **Keywords** (primary + secondary), **YouTube Shorts title**, **YouTube description**, **Facebook caption**, **Publishing** (thumbnail offset, AI-generated).
+`# NNN — Title`, then **Lesson**, **On-screen text**, **Narration**, **Keywords** (primary + secondary), **YouTube Shorts title**, **YouTube description**, **Facebook caption**, **Publishing** (thumbnail offset, AI-generated).

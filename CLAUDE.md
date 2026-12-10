@@ -1,7 +1,8 @@
 # Lumerious reels — working rules for Claude
 
-Lumerious is a page that shares one life lesson per day as a short animated reel. Since 8 Dec 2026 every reel uses the **Quote format**: a calm Gemini scene with one gentle action in the lower half and one plain line in soft serif text in the top third, with the Lumerious theme (reference: `reels/024_toolbox/`). Kaia is optional.
-**Always follow `STYLE_GUIDE.md` exactly.** Consistency of video, text and thumbnail is the brand identity. Never change fonts, sizes, colours, positions, timing or grade per reel. Only the clip, the line and the calm_start/calm_end change.
+Lumerious is a page that shares one life lesson per day as a short reel. **Since 11 Dec 2026 every reel uses the Story Cards format** (reference: `reels/025_mixtape/`): 5 warm storybook stills, one connected sentence across them in Lora serif, the LOCKED music `brand/music/lumerious_cards_theme.wav`, and the LOCKED narrator Bella (Kokoro `af_bella`, speed 1.04) who talks to the viewer instead of reading the screen (STYLE_GUIDE §5–6).
+**Always follow `STYLE_GUIDE.md` exactly.** Music, voice, speaking style, narration rules, card timing, fonts, sizes, colours and positions are locked. Per reel only the 5 images, the on-screen text, `narration.json` and the per-card `x`/`fy` crop change.
+Build: `bash tools/setup_voice.sh` once per session, then `python3 tools/build_story_reel.py reels/NNN_slug` (needs card1–5.png, spec_cards.json like 025's, narration.json). Image generation: Claude makes the images; the method is being decided with the owner (11 Dec 2026). The Gemini/Quote workflow steps below are retired where they conflict.
 
 ## Files
 - `PROJECT_PLAYBOOK.md`: the full end-to-end logic, IDs, decisions and troubleshooting. Read it when anything is unclear.
