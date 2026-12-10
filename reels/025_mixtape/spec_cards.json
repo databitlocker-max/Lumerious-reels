@@ -1,0 +1,10 @@
+{"id":"025","slug":"mixtape","title":"The Mixtape","out":"025_mixtape_cards.mp4",
+ "font_dir":"/home/claude/lumerious-reels/brand/fonts","music":"music_cards.wav",
+ "size":74,"pay_size":84,"step":98,"y_center":470,
+ "cards":[
+  {"image":"card1.png","dur":3.6,"lines":[["Someone sat by the radio",0]]},
+  {"image":"card2.png","dur":3.0,"lines":[["for hours,",0]]},
+  {"image":"card3.png","dur":3.1,"lines":[["finger on",0],["the record button,",0]]},
+  {"image":"card4.png","dur":3.1,"lines":[["just to catch",0],["your song.",0]]},
+  {"image":"card5.png","dur":4.2,"lines":[["That's how people say",0],["you matter.",1]],"sig":1}
+ ]}
