@@ -1,10 +1,87 @@
-{"id":"025","slug":"mixtape","title":"The Mixtape","out":"025_mixtape_cards.mp4",
- "font_dir":"/home/claude/lumerious-reels/brand/fonts","music":"music_cards.wav",
- "size":74,"pay_size":84,"step":98,"y_center":470,
- "cards":[
-  {"image":"card1.png","dur":3.6,"lines":[["Someone sat by the radio",0]]},
-  {"image":"card2.png","dur":3.0,"lines":[["for hours,",0]]},
-  {"image":"card3.png","dur":3.1,"lines":[["finger on",0],["the record button,",0]]},
-  {"image":"card4.png","dur":3.1,"lines":[["just to catch",0],["your song.",0]]},
-  {"image":"card5.png","dur":4.2,"lines":[["That's how people say",0],["you matter.",1]],"sig":1}
- ]}
+{
+ "id": "025",
+ "slug": "mixtape",
+ "title": "The Mixtape",
+ "out": "025_mixtape_cards.mp4",
+ "font_dir": "/home/claude/lumerious-reels/brand/fonts",
+ "music": "music_cards.wav",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.4,
+   "lines": [
+    [
+     "Remember when someone",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "waited by the radio",
+     0
+    ],
+    [
+     "for hours,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "just to record",
+     0
+    ],
+    [
+     "your favorite song,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and drew a tiny heart",
+     0
+    ],
+    [
+     "on the label?",
+     0
+    ]
+   ],
+   "fy": 0.0,
+   "x": 0.8
+  },
+  {
+   "image": "card5.png",
+   "dur": 4.8,
+   "lines": [
+    [
+     "Some people never say",
+     0
+    ],
+    [
+     "“you matter.”",
+     0
+    ],
+    [
+     "They just show it.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}
