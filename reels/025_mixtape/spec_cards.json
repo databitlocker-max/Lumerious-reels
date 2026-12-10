@@ -12,7 +12,7 @@
  "cards": [
   {
    "image": "card1.png",
-   "dur": 3.4,
+   "dur": 3.6,
    "lines": [
     [
      "Remember when someone",
@@ -66,7 +66,7 @@
   },
   {
    "image": "card5.png",
-   "dur": 4.8,
+   "dur": 5.4,
    "lines": [
     [
      "Some people never say",
@@ -83,5 +83,6 @@
    ],
    "sig": 1
   }
- ]
+ ],
+ "music_note": "compose_music_cards.py variant 44 (Ambient Glow + soft piano pulse, 66.7 BPM, 4 beats per card, 6 on the last)"
 }
