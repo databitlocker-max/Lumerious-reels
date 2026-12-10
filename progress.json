@@ -1,5 +1,5 @@
 {
-  "last_prompted": 25,
+  "last_prompted": 26,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -272,8 +272,19 @@
     },
     "025": {
       "title": "The Mixtape",
-      "status": "prompt_sent",
-      "prompted": "2026-12-08"
+      "status": "quote_prompt_sent",
+      "prompted": "2026-12-08",
+      "format": "quote",
+      "quote_prompted": "2026-12-10",
+      "planned_line": "They waited hours / for your song. / That's how much / you mattered."
+    },
+    "026": {
+      "title": "The Drive-In Movie",
+      "status": "quote_prompt_sent",
+      "prompted": "2026-12-10",
+      "format": "quote",
+      "quote_prompted": "2026-12-10",
+      "planned_line": "You can't stop / the rain. / But you can / bring a blanket."
     }
   }
 }
