@@ -292,7 +292,14 @@
       "cards_planned": "2026-12-11",
       "built": "2026-12-11",
       "video": "026_drive-in-movie_story.mp4",
-      "thumbnail_offset_ms": 16400
+      "thumbnail_offset_ms": 16400,
+      "alt_version": {
+        "folder": "026_drive-in-movie_lumi",
+        "video": "026_drive-in-movie-lumi_story.mp4",
+        "character": "Lumi (code-drawn paper lantern)",
+        "built": "2026-12-11",
+        "note": "owner asked for a Lumi version to compare; owner picks one to publish"
+      }
     },
     "027": {
       "title": "The Locker Combination",

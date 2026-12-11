@@ -1,0 +1,91 @@
+{
+ "id": "026",
+ "slug": "drive-in-movie-lumi",
+ "title": "The Drive-In Movie (Lumi)",
+ "out": "026_drive-in-movie-lumi_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that",
+     0
+    ],
+    [
+     "drive-in night",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "when the rain",
+     0
+    ],
+    [
+     "rolled in,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and someone",
+     0
+    ],
+    [
+     "reached back",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "for the blankets",
+     0
+    ],
+    [
+     "they'd packed",
+     0
+    ],
+    [
+     "before you even left?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "You can't stop the rain.",
+     0
+    ],
+    [
+     "But you can",
+     0
+    ],
+    [
+     "bring a blanket.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}
