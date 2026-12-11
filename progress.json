@@ -283,13 +283,16 @@
     },
     "026": {
       "title": "The Drive-In Movie",
-      "status": "cards_planned",
+      "status": "built_awaiting_approval",
       "prompted": "2026-12-10",
       "format": "story_cards",
       "quote_prompted": "2026-12-10",
       "planned_line": "You can't stop the rain. / But you can / bring a blanket.",
-      "note": "Story Cards text + narration + image prompts ready (reels/026_drive-in-movie/plan.md); images pending",
-      "cards_planned": "2026-12-11"
+      "note": "Story Cards with the beanie kid (Qwen-Image); awaiting owner approval",
+      "cards_planned": "2026-12-11",
+      "built": "2026-12-11",
+      "video": "026_drive-in-movie_story.mp4",
+      "thumbnail_offset_ms": 16400
     },
     "027": {
       "title": "The Locker Combination",

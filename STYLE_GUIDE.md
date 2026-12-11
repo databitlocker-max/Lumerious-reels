@@ -22,6 +22,12 @@ Why: Gemini video was unreliable. Five still illustrations, one connected senten
 - The 5 images tell one tiny story: 1 the place/object · 2 the person · 3 the action · 4 the loving detail · 5 the result.
 - Images are cropped to 9:16 in the build; per card only `x` (0–1 horizontal crop) and `fy` (0–1 vertical) may be set, to keep the text clear of objects.
 
+### 2.1 The Lumerious character: the beanie kid (owner choice, 11 Dec 2026)
+- Star of all 5 cards in every reel, so the face may be shown (this replaces "no clear faces" for the kid only; other people stay faceless: hands, from behind).
+- Fixed look, word for word in every image prompt: "a small gentle 7-year-old kid with a soft round face, short dark brown hair, tiny black dot eyes, rosy pink cheeks, oversized mustard-yellow knitted beanie with a big pom-pom, long navy knitted scarf, chunky cream cable-knit sweater". Style: "cute flat storybook illustration, soft gouache texture, light film grain, midnight navy and warm amber palette". Kid and action in the lower half; upper half calm, empty sky or wall.
+- Images: Qwen-Image (Hugging Face), 9:16, seed 549397479, negative prompt includes text/letters/signs. Check every image for stray text and remove it before building. References: `brand/character/beanie_kid/`.
+- Original Lumerious character. Never copy or imitate another page's or studio's characters.
+
 ## 3. On-screen text
 | Element | Font | Size | Colour |
 |---|---|---|---|
