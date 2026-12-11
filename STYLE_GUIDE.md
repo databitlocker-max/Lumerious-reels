@@ -24,7 +24,7 @@ Why: Gemini video was unreliable. Five still illustrations, one connected senten
 
 ### 2.1 The Lumerious character: Deep, the beanie kid (LOCKED by the owner, 11 Dec 2026)
 - His name is **Deep**. He is the only Lumerious character (Lumi the lantern was tried in `reels/026_drive-in-movie_lumi/` and not chosen).
-- Star of all 5 cards in every reel, so the face may be shown (this replaces "no clear faces" for the Deep only; other people stay faceless: hands, from behind).
+- Star of all 5 cards in every reel, so the face may be shown (this replaces "no clear faces" for Deep only; other people stay faceless: hands, from behind).
 - Fixed look, word for word in every image prompt: "a small gentle 7-year-old kid with a soft round face, short dark brown hair, tiny black dot eyes, rosy pink cheeks, oversized mustard-yellow knitted beanie with a big pom-pom, long navy knitted scarf, chunky cream cable-knit sweater". Style: "cute flat storybook illustration, soft gouache texture, light film grain, midnight navy and warm amber palette". Kid and action in the lower half; upper half calm, empty sky or wall.
 - Images: Qwen-Image (Hugging Face), 9:16, seed 549397479, negative prompt includes text/letters/signs. Check every image for stray text and remove it before building. References: `brand/character/deep/`.
 - Original Lumerious character. Never copy or imitate another page's or studio's characters.
