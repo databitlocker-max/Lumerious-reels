@@ -1,0 +1,87 @@
+{
+ "id": "027",
+ "slug": "locker-combination",
+ "title": "The Locker Combination",
+ "out": "027_locker-combination_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember every",
+     0
+    ],
+    [
+     "September,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "staring at your lock,",
+     0
+    ],
+    [
+     "mind blank,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "until one day",
+     0
+    ],
+    [
+     "your hands just knew",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and spun it open",
+     0
+    ],
+    [
+     "without thinking?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "You might forget.",
+     0
+    ],
+    [
+     "But what you've learned",
+     0
+    ],
+    [
+     "is still in you.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

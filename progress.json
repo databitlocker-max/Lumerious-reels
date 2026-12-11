@@ -1,5 +1,5 @@
 {
-  "last_prompted": 26,
+  "last_prompted": 27,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -283,12 +283,22 @@
     },
     "026": {
       "title": "The Drive-In Movie",
-      "status": "quote_prompt_sent",
+      "status": "cards_planned",
       "prompted": "2026-12-10",
-      "format": "quote",
+      "format": "story_cards",
       "quote_prompted": "2026-12-10",
-      "planned_line": "You can't stop / the rain. / But you can / bring a blanket.",
-      "note": "Gemini quote prompt sent 10 Dec; to be redone in Story Cards format"
+      "planned_line": "You can't stop the rain. / But you can / bring a blanket.",
+      "note": "Story Cards text + narration + image prompts ready (reels/026_drive-in-movie/plan.md); images pending",
+      "cards_planned": "2026-12-11"
+    },
+    "027": {
+      "title": "The Locker Combination",
+      "status": "cards_planned",
+      "prompted": "2026-12-11",
+      "format": "story_cards",
+      "cards_planned": "2026-12-11",
+      "planned_line": "You might forget. / But what you've learned / is still in you.",
+      "note": "Story Cards text + narration + image prompts ready (reels/027_locker-combination/plan.md); images pending"
     }
   }
 }
