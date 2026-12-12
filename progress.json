@@ -308,12 +308,19 @@
     },
     "027": {
       "title": "The Locker Combination",
-      "status": "cards_planned",
+      "status": "scheduled",
       "prompted": "2026-12-11",
       "format": "story_cards",
       "cards_planned": "2026-12-11",
       "planned_line": "You might forget. / But what you've learned / is still in you.",
-      "note": "Story Cards text + narration ready; image prompts rewritten for Deep 12 Dec 2026 (reels/027_locker-combination/plan.md); images pending: Hugging Face ZeroGPU quota exceeded 12 Dec"
+      "note": "Milo (3D, Gemini images) approved by owner 13 Dec 2026. Built before prep_cards.py, so not safe-zone shifted. Facebook only.",
+      "character": "milo",
+      "scheduled_ist": "2026-12-13 22:30",
+      "video": "027_locker-combination_story.mp4",
+      "thumbnail_offset_ms": 16400,
+      "buffer_posts": {
+        "facebook": "6b1db7e8466ad54a078ec08a"
+      }
     },
     "028": {
       "title": "The Vending Machine at 3 A.M.",
