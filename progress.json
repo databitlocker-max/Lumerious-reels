@@ -1,11 +1,10 @@
 {
   "last_prompted": 28,
-  "reels_per_day": 2,
+  "reels_per_day": 1,
   "posting_times_ist": [
-    "07:30",
-    "22:30"
+    "07:30"
   ],
-  "posting_note": "07:30 IST = 9:00 PM US Eastern (previous evening); 22:30 IST = 12:00 PM US Eastern. Taken from the owner's posting-time sheet.",
+  "posting_note": "ONE reel per day (owner rule, 13 Dec 2026). Single slot 07:30 IST = 9:00 PM US Eastern the evening before. Never two reels on one date.",
   "channels": {
     "facebook": "6b0a90de8541f09ecbd07008",
     "youtube": "6b0a91c58541f09ecbd07694"
@@ -315,7 +314,7 @@
       "planned_line": "You might forget. / But what you've learned / is still in you.",
       "note": "Milo (3D, Gemini images) approved by owner 13 Dec 2026. Built before prep_cards.py, so not safe-zone shifted. Facebook only.",
       "character": "milo",
-      "scheduled_ist": "2026-12-13 22:30",
+      "scheduled_ist": "2026-12-14 07:30",
       "video": "027_locker-combination_story.mp4",
       "thumbnail_offset_ms": 16400,
       "buffer_posts": {
