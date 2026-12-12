@@ -1,0 +1,87 @@
+{
+ "id": "028",
+ "slug": "vending-machine",
+ "title": "The Vending Machine at 3 A.M.",
+ "out": "028_vending-machine_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that night",
+     0
+    ],
+    [
+     "in the waiting room,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "when everything went",
+     0
+    ],
+    [
+     "dark and quiet,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "but the vending machine",
+     0
+    ],
+    [
+     "kept glowing,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "keeping you company",
+     0
+    ],
+    [
+     "till morning?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "Sometimes hope is just",
+     0
+    ],
+    [
+     "a light that",
+     0
+    ],
+    [
+     "stays on with you.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

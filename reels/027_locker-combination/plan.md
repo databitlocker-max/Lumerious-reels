@@ -2,29 +2,29 @@
 
 Lesson: You forgot it every September, and your hands remembered by October. What you've learned is still in you, even when you forget.
 
-## Shared image style (add to every image)
-
-Warm lo-fi storybook illustration, painterly gouache texture, soft film grain, midnight navy and warm amber palette, cosy, nostalgic, hopeful, 1980s–90s small-town America. Vertical 9:16. The upper half of the frame is calm and empty (sky, wall or soft blur) for text; the subject sits in the lower half, centred. No text, letters, logos or signs anywhere. No visible faces: people only from behind, in silhouette, or as hands.
+## Image settings (STYLE_GUIDE §2.1, updated for Deep 12 Dec 2026)
+Qwen-Image (Hugging Face), 9:16, seed 549397479, randomize off. Negative prompt: "text, letters, words, numbers, signs, logos, watermark, writing, labels, blurry, low resolution, extra fingers, deformed".
+Every prompt starts with the style: "cute flat storybook illustration, soft gouache texture, light film grain, midnight navy and warm amber palette." Deep's look, word for word: "a small gentle 7-year-old kid with a soft round face, short dark brown hair, tiny black dot eyes, rosy pink cheeks, oversized mustard-yellow knitted beanie with a big pom-pom, long navy knitted scarf, chunky cream cable-knit sweater". Kid and action in the lower half; upper half calm and empty.
 
 ## The 5 images
 
-1. The place: an empty high school hallway after the bell, a long row of metal lockers in the lower half, afternoon sun through tall windows making warm stripes on the floor; calm wall and soft light above.
+1. The place: an empty 1990s school hallway after the bell, a row of blue metal lockers in the lower half, afternoon sun through tall windows making amber stripes on the floor; Deep, small backpack on, walking toward the lockers. Upper half: plain soft wall.
    On screen: Remember every / September,
 
-2. The person: from behind, a teenager with a backpack standing at one locker in early September, head tilted, one hand hovering at the combination lock, unsure.
+2. The person: Deep at his locker, three-quarter view, head tilted, puzzled little frown, one finger hovering near the round combination lock (no numbers readable).
    On screen: staring at your lock, / mind blank,
 
-3. The action: close view of fingers turning the dial of a combination lock, quick and sure, warm sunlight on the metal, soft blur behind.
+3. The action: Deep smiling confidently, eyes half closed, his small hand quickly spinning the dial, little motion swirl lines, golden autumn sunlight.
    On screen: until one day / your hands just knew
 
-4. The loving detail: the locker door swinging open, inside a small photo strip and a hand-drawn doodle taped to the door (no readable text), a hoodie on the hook, a few autumn leaves stuck to a sneaker.
+4. The loving detail: Deep happily swinging the locker door open; inside a crayon sun doodle and a small photo strip taped to the door, a red hoodie on the hook, orange leaves on the floor.
    On screen: and spun it open / without thinking?
 
-5. The result: from behind, the teenager walking down the hallway in golden October light, backpack on one shoulder, orange leaves visible through the tall windows, relaxed and confident.
+5. The result: Deep walking happily down the hallway in golden October light, backpack on one shoulder, orange trees through the windows, a few leaves drifting.
    On screen: You might forget. / But what you've learned / is still in you.
 
 
-## Narration (Bella, timings checked 11 Dec 2026: all lines inside the card limits)
+## Narration (Bella, timings re-checked 12 Dec 2026: all lines inside the card limits, ends 18.99 s)
 
 - card 1: Hey... remember the first day back?
 - card 2: You'd stand at that locker... and the numbers? Totally gone.
@@ -34,4 +34,4 @@ Warm lo-fi storybook illustration, painterly gouache texture, soft film grain, m
 - card 5: But what you've learned... it's still right there in you.
 
 
-Status: text, narration and image prompts ready; images pending (method being decided with the owner). Build after card1–5.png are added: `python3 tools/build_story_reel.py reels/027_locker-combination`
+Status: text, narration and image prompts ready; images pending (Hugging Face ZeroGPU quota exceeded on 12 Dec 2026). Build after card1–5.png are added: `python3 tools/build_story_reel.py reels/027_locker-combination`

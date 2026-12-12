@@ -1,5 +1,5 @@
 {
-  "last_prompted": 27,
+  "last_prompted": 28,
   "reels_per_day": 2,
   "posting_times_ist": [
     "07:30",
@@ -313,7 +313,16 @@
       "format": "story_cards",
       "cards_planned": "2026-12-11",
       "planned_line": "You might forget. / But what you've learned / is still in you.",
-      "note": "Story Cards text + narration + image prompts ready (reels/027_locker-combination/plan.md); images pending"
+      "note": "Story Cards text + narration ready; image prompts rewritten for Deep 12 Dec 2026 (reels/027_locker-combination/plan.md); images pending: Hugging Face ZeroGPU quota exceeded 12 Dec"
+    },
+    "028": {
+      "title": "The Vending Machine at 3 A.M.",
+      "status": "cards_planned",
+      "prompted": "2026-12-12",
+      "format": "story_cards",
+      "cards_planned": "2026-12-12",
+      "planned_line": "Sometimes hope is just / a light that / stays on with you.",
+      "note": "Story Cards text + Deep image prompts + narration ready (reels/028_vending-machine/plan.md, timings checked); images pending: Hugging Face ZeroGPU quota exceeded 12 Dec"
     }
   }
 }
