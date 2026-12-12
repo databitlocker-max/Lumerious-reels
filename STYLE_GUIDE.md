@@ -1,7 +1,7 @@
 # Lumerious — Locked Reel Style Guide (Story Cards format, locked 11 Dec 2026)
 
 This is the Lumerious identity. Every reel must follow it exactly.
-Reference reel: `reels/025_mixtape/025_mixtape_story.mp4` (owner locked the music, voice, speaking style and narration rules on 11 Dec 2026).
+Reference reel: `reels/028_vending-machine/028_vending-machine_story.mp4` (Milo, approved 13 Dec 2026). Music, voice, speaking style and narration rules were locked on 11 Dec 2026 (first used on `reels/025_mixtape/`).
 Build: `python3 tools/build_story_reel.py reels/NNN_slug` (after `bash tools/setup_voice.sh` once per session). Never hand-edit a reel.
 Retired: the Quote format (8–10 Dec 2026, Gemini clip + one line, `tools/build_quote_reel.py`) and the Kaia v1 format (001–021).
 
@@ -16,17 +16,19 @@ Why: Gemini video was unreliable. Five still illustrations, one connected senten
 | Encode | H.264 High CRF 19 (max 9 Mbit/s), AAC 192 kbps, −14 LUFS |
 | Cover | card 5 with its text on screen; `cover_cards.png`; thumbnail offset = printed by the build (16400 ms) |
 
-## 2. Images (made by Claude; generation method being decided with the owner, 11 Dec 2026)
-- Warm lo-fi storybook illustration, painterly gouache, film grain, midnight navy + warm amber, cosy, nostalgic, hopeful. US setting.
-- Upper half calm and empty (wall, sky, soft blur) for the text; subject in the lower half, centred. No text in the images. No clear faces: people from behind, silhouettes or hands.
-- The 5 images tell one tiny story: 1 the place/object · 2 the person · 3 the action · 4 the loving detail · 5 the result.
-- Images are cropped to 9:16 in the build; per card only `x` (0–1 horizontal crop) and `fy` (0–1 vertical) may be set, to keep the text clear of objects.
+## 2. Images (made by the owner in Gemini, 13 Dec 2026; Claude preps, builds and checks them)
+- Soft 3D clay-and-felt render, warm cinematic light, shallow depth of field, midnight navy + warm amber, film grain, cosy, nostalgic, hopeful. US setting.
+- **Framing (owner-approved fixes, 13 Dec 2026):** the top 40 % is a plain DARK wall (midnight navy or deep warm brown, never light or peach) so the cream text stays crisp; Milo and every important object stay between 42 % and 80 % of the frame height (Reels buttons cover the bottom 15 %); no tall object rises above 38 %. No text, letters or numbers in the images.
+- Card 1 shows Milo's FACE (the hook), never his back. Other people stay faceless (hands, from behind).
+- The 5 images tell one tiny story: 1 the place + Milo's face · 2 the person/problem · 3 the action · 4 the loving detail · 5 the result.
+- `python3 tools/prep_cards.py reels/NNN_slug` shifts every card up 90 px (removes empty wall at the top, extends the floor) before the build. Per card only `x` and `fy` may be set. If the text touches an object, re-break that card's lines (1–3 lines per card), never change fonts or sizes.
+- Prompts: `prompts/gemini_milo_cards_template.md`. Reference reels: `reels/028_vending-machine/` (night), `reels/027_locker-combination/` (day).
 
-### 2.1 The Lumerious character: Deep, the beanie kid (LOCKED by the owner, 11 Dec 2026)
-- His name is **Deep**. He is the only Lumerious character (Lumi the lantern was tried in `reels/026_drive-in-movie_lumi/` and not chosen).
-- Star of all 5 cards in every reel, so the face may be shown (this replaces "no clear faces" for Deep only; other people stay faceless: hands, from behind).
-- Fixed look, word for word in every image prompt: "a small gentle 7-year-old kid with a soft round face, short dark brown hair, tiny black dot eyes, rosy pink cheeks, oversized mustard-yellow knitted beanie with a big pom-pom, long navy knitted scarf, chunky cream cable-knit sweater". Style: "cute flat storybook illustration, soft gouache texture, light film grain, midnight navy and warm amber palette". Kid and action in the lower half; upper half calm, empty sky or wall.
-- Images: Qwen-Image (Hugging Face), 9:16, seed 549397479, negative prompt includes text/letters/signs. Check every image for stray text and remove it before building. References: `brand/character/deep/`.
+### 2.1 The Lumerious character: Milo (LOCKED by the owner, 13 Dec 2026)
+- His name is **Milo**. He replaces Deep, the beanie kid (11 Dec 2026; Deep stays in `brand/character/deep/` and reels 025/026). Lumi the lantern was tried and not chosen.
+- Star of all 5 cards in every reel.
+- Fixed look, word for word in every image prompt: "a small gentle child with a big round smooth bald head and ONE single small dark-brown curl of hair on top, large dark glossy eyes with tiny highlights, soft rosy cheeks, tiny nose, small ears, a gentle small smile. Thick hand-knitted mustard-amber scarf with fringe, navy fleece zip jacket with ONE small gold star on the left chest, cream knit sweater under it, charcoal trousers, navy sneakers with cream soles." The scarf is the brand amber. Style: "soft 3D clay-and-felt render".
+- Reference: attach `brand/character/milo_reference_3d.png` in Gemini with the master prompt. If Milo drifts (curl, scarf or star missing or on the wrong side), re-attach it and add "Keep Milo exactly as the sheet". (`milo_alt_3d.png` is the unused felt-style alternative.)
 - Original Lumerious character. Never copy or imitate another page's or studio's characters.
 
 ## 3. On-screen text
