@@ -1,0 +1,91 @@
+{
+ "id": "029",
+ "slug": "prom-photo",
+ "title": "The Prom Photo",
+ "out": "029_prom-photo_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that",
+     0
+    ],
+    [
+     "prom photo",
+     0
+    ],
+    [
+     "on the dresser,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "everyone so stiff,",
+     0
+    ],
+    [
+     "trying too hard,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "the giant hair,",
+     0
+    ],
+    [
+     "the crooked smile,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "that someone kept",
+     0
+    ],
+    [
+     "for years?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "A little awkward.",
+     0
+    ],
+    [
+     "Still worth",
+     1
+    ],
+    [
+     "remembering.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

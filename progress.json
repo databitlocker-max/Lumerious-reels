@@ -1,5 +1,5 @@
 {
-  "last_prompted": 28,
+  "last_prompted": 29,
   "reels_per_day": 1,
   "posting_times_ist": [
     "07:30"
@@ -336,6 +336,15 @@
       "buffer_posts": {
         "facebook": "6b1db771466ad54a078e942e"
       }
+    },
+    "029": {
+      "title": "The Prom Photo",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-13",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-13",
+      "planned_line": "A little awkward. / Still worth / remembering."
     }
   }
 }
