@@ -13,15 +13,11 @@
    "dur": 3.6,
    "lines": [
     [
-     "Remember that",
+     "Remember that old",
      0
     ],
     [
-     "prom photo",
-     0
-    ],
-    [
-     "on the dresser,",
+     "prom photo,",
      0
     ]
    ]
@@ -45,28 +41,22 @@
    "dur": 3.6,
    "lines": [
     [
-     "the giant hair,",
-     0
-    ],
-    [
-     "the crooked smile,",
+     "the crooked smiles,",
      0
     ]
-   ]
+   ],
+   "fy": 0.0
   },
   {
    "image": "card4.png",
    "dur": 3.6,
    "lines": [
     [
-     "that someone kept",
-     0
-    ],
-    [
-     "for years?",
+     "kept for years?",
      0
     ]
-   ]
+   ],
+   "fy": 0.0
   },
   {
    "image": "card5.png",
@@ -85,7 +75,8 @@
      1
     ]
    ],
-   "sig": 1
+   "sig": 1,
+   "fy": 0.0
   }
  ]
 }

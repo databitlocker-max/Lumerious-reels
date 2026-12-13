@@ -339,12 +339,16 @@
     },
     "029": {
       "title": "The Prom Photo",
-      "status": "milo_prompt_sent",
+      "status": "built_awaiting_approval",
       "prompted": "2026-12-13",
       "format": "story_cards",
       "character": "milo",
       "cards_planned": "2026-12-13",
-      "planned_line": "A little awkward. / Still worth / remembering."
+      "planned_line": "A little awkward. / Still worth / remembering.",
+      "built": "2026-12-13",
+      "video": "029_prom-photo_story.mp4",
+      "thumbnail_offset_ms": 16400,
+      "note": "Card 5 payoff touches Milo's curl; a new card 5 image was requested from the owner."
     }
   }
 }

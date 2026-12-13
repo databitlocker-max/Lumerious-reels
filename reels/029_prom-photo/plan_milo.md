@@ -32,14 +32,12 @@ Reply "ready" and wait for my scene.
 
 If Milo drifts (curl, scarf or star missing or on the wrong side), re-attach the sheet and add "Keep Milo exactly as the sheet". Upload the five images here in order.
 
-## On-screen text (spec_cards.json)
-1. Remember that / prom photo / on the dresser,
+## On-screen text (spec_cards.json; re-broken 13 Dec 2026 after the build because Milo's curl reaches about 30 % of the frame in these images)
+1. Remember that old / prom photo,
 2. everyone so stiff, / trying too hard,
-3. the giant hair, / the crooked smile,
-4. that someone kept / for years?
-5. A little awkward. / *Still worth* / *remembering.* (amber payoff)
-
-28 words. Widest line "that someone kept" 647 px of 1080.
+3. the crooked smiles, (fy 0)
+4. kept for years? (fy 0)
+5. A little awkward. / *Still worth* / *remembering.* (amber payoff, fy 0). Still touches Milo's curl: needs a new card 5 image.
 
 ## Narration (Bella, timings checked 13 Dec 2026, 44 words, ends 19.23 s)
 - card 1 (0.47–2.51): Hey... do you remember that one photo?
