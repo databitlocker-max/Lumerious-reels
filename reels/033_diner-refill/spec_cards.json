@@ -1,0 +1,87 @@
+{
+ "id": "033",
+ "slug": "diner-refill",
+ "title": "The Diner Refill",
+ "out": "033_diner-refill_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember the diner",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "where your cup got",
+     0
+    ],
+    [
+     "refilled before",
+     0
+    ],
+    [
+     "you even asked,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "no words,",
+     0
+    ],
+    [
+     "just a quiet nod,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "like she already",
+     0
+    ],
+    [
+     "knew?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "The kindest people",
+     0
+    ],
+    [
+     "notice before you",
+     1
+    ],
+    [
+     "have to ask.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

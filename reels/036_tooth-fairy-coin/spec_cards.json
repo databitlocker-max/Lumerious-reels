@@ -1,0 +1,91 @@
+{
+ "id": "036",
+ "slug": "tooth-fairy-coin",
+ "title": "The Tooth Fairy Coin",
+ "out": "036_tooth-fairy-coin_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember waking up",
+     0
+    ],
+    [
+     "to a shiny coin",
+     0
+    ],
+    [
+     "under your pillow,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "when someone stayed up",
+     0
+    ],
+    [
+     "past midnight,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "tiptoeing in",
+     0
+    ],
+    [
+     "so quietly,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "just to keep",
+     0
+    ],
+    [
+     "the magic alive?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "The biggest love",
+     0
+    ],
+    [
+     "happens while",
+     1
+    ],
+    [
+     "you sleep.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

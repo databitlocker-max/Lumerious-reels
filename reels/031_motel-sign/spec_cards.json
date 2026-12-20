@@ -1,0 +1,83 @@
+{
+ "id": "031",
+ "slug": "motel-sign",
+ "title": "The Motel Sign",
+ "out": "031_motel-sign_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that motel",
+     0
+    ],
+    [
+     "sign, half its",
+     0
+    ],
+    [
+     "letters out,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "flickering in the rain,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and a tired driver",
+     0
+    ],
+    [
+     "pulled in anyway,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "just to rest?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "You don't have",
+     0
+    ],
+    [
+     "to shine perfectly",
+     0
+    ],
+    [
+     "to give rest.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

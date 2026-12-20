@@ -1,0 +1,83 @@
+{
+ "id": "035",
+ "slug": "height-marks",
+ "title": "The Height Marks",
+ "out": "035_height-marks_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember those pencil",
+     0
+    ],
+    [
+     "marks on the doorframe,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "each one a",
+     0
+    ],
+    [
+     "little higher,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and you never",
+     0
+    ],
+    [
+     "noticed growing,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "inch by quiet inch,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "Easy to miss,",
+     0
+    ],
+    [
+     "until you",
+     1
+    ],
+    [
+     "look back.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

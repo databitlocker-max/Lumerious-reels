@@ -1,0 +1,83 @@
+{
+ "id": "030",
+ "slug": "road-map",
+ "title": "The Road Map",
+ "out": "030_road-map_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that map",
+     0
+    ],
+    [
+     "that never folded",
+     0
+    ],
+    [
+     "back right,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "every wrong turn,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "creased and crumpled,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and it still",
+     0
+    ],
+    [
+     "got us there?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "Plans get messy.",
+     0
+    ],
+    [
+     "Still they lead",
+     1
+    ],
+    [
+     "you home.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

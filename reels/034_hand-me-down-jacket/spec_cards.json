@@ -1,0 +1,83 @@
+{
+ "id": "034",
+ "slug": "hand-me-down-jacket",
+ "title": "The Hand-Me-Down Jacket",
+ "out": "034_hand-me-down-jacket_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember that old",
+     0
+    ],
+    [
+     "jacket on the hook,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "your brother's first,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "then yours,",
+     0
+    ],
+    [
+     "then your cousin's,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "worn soft by",
+     0
+    ],
+    [
+     "everyone you love?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "Love is passed down",
+     0
+    ],
+    [
+     "in what we wear",
+     1
+    ],
+    [
+     "out together.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}

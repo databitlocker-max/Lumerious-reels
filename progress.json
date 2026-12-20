@@ -1,5 +1,5 @@
 {
-  "last_prompted": 29,
+  "last_prompted": 36,
   "reels_per_day": 1,
   "posting_times_ist": [
     "07:30"
@@ -354,6 +354,76 @@
       "buffer_posts": {
         "facebook": "6b1ecf0657640054288d180c"
       }
+    },
+    "030": {
+      "title": "The Road Map",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "Plans get messy. / Still they lead / you home.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "031": {
+      "title": "The Motel Sign",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "You don't have / to shine perfectly / to give rest.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "032": {
+      "title": "The Missed Exit",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "Missing an exit / isn't the end. / Just more road.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "033": {
+      "title": "The Diner Refill",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "The kindest people / notice before you / have to ask.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "034": {
+      "title": "The Hand-Me-Down Jacket",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "Love is passed down / in what we wear / out together.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "035": {
+      "title": "The Height Marks",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "Easy to miss, / until you / look back.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
+    },
+    "036": {
+      "title": "The Tooth Fairy Coin",
+      "status": "milo_prompt_sent",
+      "prompted": "2026-12-20",
+      "format": "story_cards",
+      "character": "milo",
+      "cards_planned": "2026-12-20",
+      "planned_line": "The biggest love / happens while / you sleep.",
+      "note": "Prompts sent 20 Dec 2026 (weekly run). Awaiting the owner's 5 Gemini images. Facebook only."
     }
   }
 }

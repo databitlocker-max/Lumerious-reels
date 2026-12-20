@@ -1,0 +1,87 @@
+{
+ "id": "032",
+ "slug": "missed-exit",
+ "title": "The Missed Exit",
+ "out": "032_missed-exit_cards.mp4",
+ "size": 74,
+ "pay_size": 84,
+ "step": 98,
+ "y_center": 470,
+ "cards": [
+  {
+   "image": "card1.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "Remember when we",
+     0
+    ],
+    [
+     "missed our exit,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card2.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "and thought it",
+     0
+    ],
+    [
+     "was ruined,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card3.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "but it was just",
+     0
+    ],
+    [
+     "a few more miles?",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card4.png",
+   "dur": 3.6,
+   "lines": [
+    [
+     "under a wide",
+     0
+    ],
+    [
+     "open sky,",
+     0
+    ]
+   ]
+  },
+  {
+   "image": "card5.png",
+   "dur": 5.4,
+   "lines": [
+    [
+     "Missing an exit",
+     0
+    ],
+    [
+     "isn't the end.",
+     0
+    ],
+    [
+     "Just more road.",
+     1
+    ]
+   ],
+   "sig": 1
+  }
+ ]
+}
